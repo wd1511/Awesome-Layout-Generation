@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-11-20.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-11-22.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,10 +24,11 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 
 ## 2026
 
+- [Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement](https://arxiv.org/abs/2611.25708) · arXiv 2026
 - [PosterCraft: Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework](https://proceedings.iclr.cc/paper_files/paper/2026/hash/68d88dcd1e1917c74993902073f08e40-Abstract-Conference.html) · ICLR 2026
 - [CreatiDesign: A Unified Multi-Conditional Diffusion Transformer for Creative Graphic Design](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b46b78c353f672d83997d4cce5f1b0fb-Abstract-Conference.html) · ICLR 2026
-- [i-Design: Step-by-Step Graphic Layout Design with Progressive Aesthetic Policy Optimization](https://eccv.ecva.net/virtual/2026/poster/5750) · ECCV 2026
-- [PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design](https://arxiv.org/abs/2512.04082) · ECCV 2026
+- [i-Design: Step-by-Step Graphic Layout Design with Progressive Aesthetic Policy Optimization](https://doi.org/10.1007/978-3-032-37232-1_35) · ECCV 2026
+- [PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design](https://doi.org/10.1007/978-3-032-37450-9_14) · ECCV 2026
 - [SIMPLEPOSTER: A SIMPLE BASELINE FOR PRODUCT POSTER GENERATION](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_SIMPLEPOSTER_A_SIMPLE_BASELINE_FOR_PRODUCT_POSTER_GENERATION_CVPR_2026_paper.html) · CVPR 2026
 - [PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow](https://openaccess.thecvf.com/content/CVPR2026/html/Shuai_PSDesigner_Automated_Graphic_Design_with_a_Human-Like_Creative_Workflow_CVPR_2026_paper.html) · CVPR 2026
 - [PosterVerse: A Full-Workflow Framework for Commercial-Grade Poster Generation with HTML-Based Scalable Typography](https://arxiv.org/abs/2601.03993) · AAAI 2026
@@ -37,10 +38,12 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 - [GAN-based Domain Adaptation for Image-aware Layout Generation in Advertising Poster Design](https://arxiv.org/abs/2604.07409) · IEEE TPAMI 2026
 - [Seeing is Improving: Visual Feedback for Iterative Text Layout Refinement](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Seeing_is_Improving_Visual_Feedback_for_Iterative_Text_Layout_Refinement_CVPR_2026_paper.html) · CVPR 2026
 - [OmniDocLayout: Towards Diverse Document Layout Generation via Coarse-to-Fine LLM Learning](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_OmniDocLayout_Towards_Diverse_Document_Layout_Generation_via_Coarse-to-Fine_LLM_Learning_CVPR_2026_paper.html) · CVPR 2026
-- [DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation](https://arxiv.org/abs/2602.17690) · ACMMM 2026
+- [DesignAsCode: Bridging Structural Editability and Visual Fidelity in Graphic Design Generation](https://doi.org/10.1145/3767308.3835962) · ACMMM 2026
+- [ReDesign: Recovering Editable Design Structures from Images via Agentic Decomposition](https://doi.org/10.1007/978-3-032-37255-0_16) · ECCV 2026
+- [CreatiParser: Generative Image Parsing of Raster Graphic Designs into Editable Layers](https://doi.org/10.1109/TMM.2026.3741616) · IEEE Transactions on Multimedia 2026
 - [Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Qwen-Image-Layered_Towards_Inherent_Editability_via_Layer_Decomposition_CVPR_2026_paper.html) · CVPR 2026
 - [P2P: Automated Paper-to-Poster Generation and Fine-Grained Benchmark](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1fe6f635fe265292aba3987b5123ae3d-Abstract-Conference.html) · ICLR 2026
-- [Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models](https://arxiv.org/abs/2608.26716) · ECCV 2026
+- [Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models](https://doi.org/10.1007/978-3-032-37435-6_12) · ECCV 2026
 - [PosterReward: Unlocking Accurate Evaluation for High-Quality Graphic Design Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html) · CVPR 2026
 - [PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PosterOmni_Generalized_Artistic_Poster_Creation_via_Task_Distillation_and_Unified_CVPR_2026_paper.html) · CVPR 2026
 - [UniLayDiff: A Unified Diffusion Transformer for Content-Aware Layout Generation](https://arxiv.org/abs/2512.08897) · CVPR 2026 Findings
@@ -54,7 +57,7 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 - [SkyReels-Text: Fine-Grained Font-Controllable Text Editing for Poster Design](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_SkyReels-Text_Fine-Grained_Font-Controllable_Text_Editing_for_Poster_Design_CVPR_2026_paper.html) · CVPR 2026
 - [Can Vision–Language Models Assess Graphic Design Aesthetics? A Benchmark, Evaluation, and Dataset Perspective.](https://proceedings.iclr.cc/paper_files/paper/2026/hash/844a3c3b8d9bccf0c24dfe07ea59517b-Abstract-Conference.html) · ICLR 2026
 - [CANDO: Cooperative Agentic Network for Layout Design Optimization](https://arxiv.org/abs/2610.10044) · NeurIPS 2026 (accepted)
-- [Human-aware Design Generation: Adding 3D Humans into Graphic Designs](https://arxiv.org/abs/2609.17689) · ACMMM 2026
+- [Human-aware Design Generation: Adding 3D Humans into Graphic Designs](https://doi.org/10.1145/3767308.3836019) · ACMMM 2026
 - [From Pixels to Policies: Reinforcing Spatial Reasoning in Language Models for Content-Aware Layout Design](https://aclanthology.org/2026.acl-industry.104/) · ACL 2026 Industry Track
 - [InfoEdit: Probing Global Layout Reasoning in Infographic Editing](https://aclanthology.org/2026.emnlp-main.2513/) · EMNLP 2026
 - [Detect Anything in Graphic Design: Element-Level Rewards for Autoregressive Detection](https://arxiv.org/abs/2609.07072) · NeurIPS 2026 (accepted)
@@ -64,7 +67,7 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 - [PosterGen: Aesthetic-Aware Multi-Modal Paper-to-Poster Generation via Multi-Agent LLMs](https://arxiv.org/abs/2508.17188) · CVPR 2026 Findings
 - [InfoAlign: A Human-AI Co-Creation System for Storytelling with Infographics](https://arxiv.org/abs/2602.22901) · CHI 2026
 - [MaterialVellum: Steering Generative AI by Leveraging Expressive Material Affordances to Form Design Constraints](https://arxiv.org/abs/2611.01800) · UIST 2026
-- [Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising](https://arxiv.org/abs/2607.00407) · ECCV 2026
+- [Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising](https://doi.org/10.1007/978-3-032-37335-9_20) · ECCV 2026
 - [SlideForge: Controllable Editing of Slides as Structured Artifacts](https://aclanthology.org/2026.emnlp-main.1690/) · EMNLP 2026
 - [EvoDesign: Agentic Editable Diagram Creation via Design Expertise Evolution](https://arxiv.org/abs/2604.09568) · NeurIPS 2026 (accepted)
 - [SlideGen: Collaborative Multimodal Agents for Scientific Slide Generation](https://arxiv.org/abs/2512.04529) · ACMMM 2026
@@ -191,6 +194,7 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 
 ### 2021
 
+- [Vinci: An Intelligent Graphic Design System for Generating Advertising Posters](https://doi.org/10.1145/3411764.3445117) · CHI 2021
 - [LayoutTransformer: Layout Generation and Completion with Self-attention](https://arxiv.org/abs/2006.14615) · ICCV 2021
 - [Variational Transformer Networks for Layout Generation](https://openaccess.thecvf.com/content/CVPR2021/papers/Arroyo_Variational_Transformer_Networks_for_Layout_Generation_CVPR_2021_paper.pdf) · CVPR 2021
 - [CanvasVAE: Learning to Generate Vector Graphic Documents](https://arxiv.org/abs/2108.01249) · ICCV 2021

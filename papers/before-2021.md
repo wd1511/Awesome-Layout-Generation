@@ -2,11 +2,17 @@
 
 # Papers from 2021 and earlier
 
-**Last updated: 2026-11-20.**
+**Last updated: 2026-11-22.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
 ### 2021
+
+**Vinci: An Intelligent Graphic Design System for Generating Advertising Posters** <br>
+*Shunan Guo, Zhuochen Jin, Fuling Sun, Jingwen Li, Zhaorui Li, Yang Shi, Nan Cao.* <br>
+CHI 2021, Tongji University <br>
+**Content-Aware** **Graphic Design Generation** [[Paper](https://idvxlab.com/papers/2021CHI_Vinci_Guo.pdf)]
+[[Proceedings](https://doi.org/10.1145/3411764.3445117)] <br>
 
 **Constrained Graphic Layout Generation via Latent Optimization** <br>
 *Kotaro Kikuchi, Edgar Simo-Serra, Mayu Otani, Kota Yamaguchi.* <br>

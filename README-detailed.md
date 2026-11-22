@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-The full bibliography of graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-11-20.**
+The full bibliography of graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-11-22.**
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -64,6 +64,8 @@ The full bibliography of graphic layout generation, poster design, document layo
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- Slide2PPT-Bench (slide-image reconstruction evaluated on rendering and native editable objects, 2026) [[Paper](https://arxiv.org/abs/2611.25708)] <br>
+- ReDesign Figma-909 (edit replay on reconstructed design layers across 909 frames, ECCV 2026) [[Paper](https://arxiv.org/abs/2607.25565)] [[Dataset](https://huggingface.co/datasets/Jintae-Park/ReDesign-Figma909)] <br>
 - Beagle+ (canonicalized chart SVGs for reconstruction and editing, Chart2SVG, IEEE VIS 2026) [[Paper](https://arxiv.org/abs/2608.26544)] [[Dataset](https://huggingface.co/datasets/syslocker/Beagle_Plus)] <br>
 - SlidesBench (AutoPresent, CVPR 2025) [[Paper](https://arxiv.org/abs/2501.00912)] [[Github / Data](https://github.com/para-lost/AutoPresent)] <br>
 - IGenBench (text-to-infographic reliability, ACL 2026) [[Paper](https://arxiv.org/abs/2601.04498)] [[Project](https://igen-bench.vercel.app/)] <br>
@@ -89,6 +91,20 @@ The full bibliography of graphic layout generation, poster design, document layo
 [Browse all datasets →](papers/datasets.md)
 
 ## 2026
+
+**Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement** <br>
+*Baoliang Chen, Xinlong Bu, Lingyu Zhu, Xiangjie Sui.* <br>
+arXiv 2026, City University of Hong Kong & South China Normal University & City University of Macau <br>
+**Graphic Design Editing** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.25708)] <br>
+
+**ReDesign: Recovering Editable Design Structures from Images via Agentic Decomposition** <br>
+*Jooyeol Yun, Jintae Park, Hyesu Lim, Junha Hyung, Hyungjin Chung, Jaegul Choo.* <br>
+ECCV 2026, KAIST & Helmholtz Munich & Korea University & EverEx <br>
+**Graphic Design Editing** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2607.25565)]
+[[Proceedings](https://doi.org/10.1007/978-3-032-37255-0_16)]
+[[Project](https://jintae-00.github.io/ReDesign/)]
+[[Github](https://github.com/jintae-00/ReDesign)]
+[[Dataset](https://huggingface.co/datasets/Jintae-Park/ReDesign-Figma909)] <br>
 
 **Sightline: Long-Window Speculative Decoding for Fast SVG Generation** <br>
 *Yanchao Li, Ben Gao, Jiaqing Xie, Yusu Zhang, Beilun Wang, Yanbo Wang, Xiaohua Xu, Nanqing Dong, Tianfan Fu, Zhongyu Huang.* <br>
@@ -470,6 +486,7 @@ arXiv 2026, Navers Lab, Einsia.AI & Tsinghua University <br>
 *Yiyang Huang, Zhaowen Wang, Simon Jenni, Jing Shi, Yitian Zhang, Yizhou Wang, Yun Fu.* <br>
 ECCV 2026, Northeastern University & Adobe Research <br>
 **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2608.26716)]
+[[Proceedings](https://doi.org/10.1007/978-3-032-37435-6_12)]
 [[Project](https://hukcc.github.io/Beyond-Atomic-Layouts/)]
 [[Conference](https://eccv.ecva.net/virtual/2026/poster/4079)] <br>
 
@@ -489,7 +506,8 @@ arXiv 2026, Nanjing University <br>
 **Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising** <br>
 *Tianci Liu, Zihan Dong, Linjun Zhang, Haoyu Wang, Jing Gao, Emre Kiciman, Ranveer Chandra, Wei-Ting Chen.* <br>
 ECCV 2026, Purdue University & Rutgers University & University at Albany & Microsoft <br>
-**Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2607.00407)] <br>
+**Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2607.00407)]
+[[Proceedings](https://doi.org/10.1007/978-3-032-37335-9_20)] <br>
 
 **X+Slides: Benchmarking Audience-Conditioned Slide Generation** <br>
 *Haodong Chen, Xuanhe Zhou, Wei Zhou, Xinyue Shao, Yanbing Zhu, Bo Wang, Jiawei Hong, Anya Jia, Fan Wu.* <br>
@@ -613,12 +631,14 @@ ACL 2026, Zhejiang University & University of Electronic Science and Technology 
 **i-Design: Step-by-Step Graphic Layout Design with Progressive Aesthetic Policy Optimization** <br>
 *Sohan Patnaik, Rishabh Jain, Balaji Krishnamurthy, Mausoom Sarkar.* <br>
 ECCV 2026, Adobe & Tether <br>
-**Content-Agnostic** **LLM-based** [[Paper](https://eccv.ecva.net/virtual/2026/poster/5750)] <br>
+**Content-Agnostic** **LLM-based** [[Paper](https://eccv.ecva.net/virtual/2026/poster/5750)]
+[[Proceedings](https://doi.org/10.1007/978-3-032-37232-1_35)] <br>
 
 **PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design** <br>
 *Jiazhe Wei, Ken Li, Tianyu Lao, Haofan Wang, Liang Wang, Caifeng Shan, Chenyang Si.* <br>
 ECCV 2026, LibLib.ai & PRLab, Nanjing University & Institute of Automation, Chinese Academy of Sciences <br>
 **Content-Aware** **LLM-based** [[Paper](https://arxiv.org/abs/2512.04082)]
+[[Proceedings](https://doi.org/10.1007/978-3-032-37450-9_14)]
 [[Project](https://postercopilot.github.io/)]
 [[Conference](https://eccv.ecva.net/virtual/2026/poster/4148)] <br>
 
@@ -644,6 +664,7 @@ NeurIPS 2026 (CLEA Workshop), Adobe & Brown University <br>
 *Zijin Hou, Ying Cao.* <br>
 ACMMM 2026, ShanghaiTech University, Shanghai, China <br>
 **Graphic Design Generation** [[Paper](https://arxiv.org/abs/2609.17689)]
+[[Proceedings](https://doi.org/10.1145/3767308.3836019)]
 [[Github](https://github.com/GreyNails/Human-aware-Design-Generation-Adding-3D-Humans-into-Graphic-Designs)] <br>
 
 **From Transient Prompts to Persistent Control: Scientific Poster Generation via Recursive Semantic-Geometric Contracts** <br>
@@ -736,8 +757,9 @@ CVPR 2026, Taobao & Tmall Group, Alibaba Group & Yuvion Team, Alibaba Group <br>
 
 **CreatiParser: Generative Image Parsing of Raster Graphic Designs into Editable Layers** <br>
 *Weidong Chen, Dexiang Hong, Zhendong Mao, Yutao Cheng, Xinyan Liu, Lei Zhang, Yongdong Zhang.* <br>
-arXiv 2026, University of Science and Technology of China & Independent Researcher & Harbin Institute of Technology (Weihai) & Institute of Artificial Intelligence, Hefei Comprehensive National Science Center <br>
-**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2604.19632)] <br>
+IEEE Transactions on Multimedia 2026, University of Science and Technology of China & Independent Researcher & Harbin Institute of Technology (Weihai) & Institute of Artificial Intelligence, Hefei Comprehensive National Science Center <br>
+**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2604.19632)]
+[[Journal](https://doi.org/10.1109/TMM.2026.3741616)] <br>
 
 **AeSlides: Incentivizing Aesthetic Layout in LLM-Based Slide Generation via Verifiable Rewards** <br>
 *Yiming Pan, Chengwei Hu, Xuancheng Huang, Can Huang, Mingming Zhao, Yuean Bi, Xiaohan Zhang, Aohan Zeng, Linmei Hu.* <br>
@@ -845,6 +867,7 @@ CVPR 2026, The Hong Kong University of Science and Technology (Guangzhou), & Mei
 *Ziyuan Liu, Shizhao Sun, Danqing Huang, Yingdong Shi, Meisheng Zhang, Ji Li, Jingsong Yu, Jiang Bian.* <br>
 ACMMM 2026, School of Software and Microelectronics, Peking University, Beijing, China & Microsoft, Beijing, China & Microsoft, Mountain View, USA & ShanghaiTech University, Shanghai, China & Peking University, Beijing, China <br>
 **Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2602.17690)]
+[[Proceedings](https://doi.org/10.1145/3767308.3835962)]
 [[Conference](https://2026.acmmm.org/site/technical-programme.html)]
 [[Project](https://liuziyuan1109.github.io/design-as-code/)] <br>
 
@@ -948,6 +971,11 @@ ICLR 2026, ByteDance, China & College of Computer Science, Beijing Information S
 [Browse all papers →](papers/2026.md)
 
 ## 2025
+
+**Dual discriminator GANs with multi-focus label matching for image-aware layout generation** <br>
+*Chenchen Xu, Kaixin Han, Min Zhou, Weiwei Xu.* <br>
+Displays 2025 <br>
+**Content-Aware** [[Paper](https://doi.org/10.1016/j.displa.2025.102970)] <br>
 
 **AutoPresent: Designing Structured Visuals from Scratch** <br>
 *Jiaxin Ge, Zora Zhiruo Wang, Xuhui Zhou, Yi-Hao Peng, Sanjay Subramanian, Qinyue Tan, Maarten Sap, Alane Suhr, Daniel Fried, Graham Neubig, Trevor Darrell.* <br>
@@ -1547,6 +1575,12 @@ IEEE TVCG (online 2022, volume 2023), Microsoft Research Asia & Peking Universit
 ## 2021 and earlier
 
 ### 2021
+
+**Vinci: An Intelligent Graphic Design System for Generating Advertising Posters** <br>
+*Shunan Guo, Zhuochen Jin, Fuling Sun, Jingwen Li, Zhaorui Li, Yang Shi, Nan Cao.* <br>
+CHI 2021, Tongji University <br>
+**Content-Aware** **Graphic Design Generation** [[Paper](https://idvxlab.com/papers/2021CHI_Vinci_Guo.pdf)]
+[[Proceedings](https://doi.org/10.1145/3411764.3445117)] <br>
 
 **Constrained Graphic Layout Generation via Latent Optimization** <br>
 *Kotaro Kikuchi, Edgar Simo-Serra, Mayu Otani, Kota Yamaguchi.* <br>

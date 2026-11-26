@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-11-22.**
+**Last updated: 2026-11-26.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -25,6 +25,7 @@
 
 ### Poster and Graphic Design Datasets
 
+- LayerFolio (100,377 human-reviewed layered scenes with compositing graphs and RGBA assets, 2026) [[Paper](https://arxiv.org/abs/2611.30067)] [[Dataset](https://huggingface.co/datasets/FolioWeaver/LayerFolio)] <br>
 - CGL Dataset v2 (CIKM 2023) [[Paper](https://arxiv.org/abs/2306.09086)] [[Github](https://github.com/liuan0803/RADM?tab=readme-ov-file)] [[Download](https://github.com/liuan0803/RADM?tab=readme-ov-file)] <br>
 - Layout-HF100k (Uni-Layout, ACMMM 2025) [[Paper](https://arxiv.org/abs/2508.02374)] [[Github / Data](https://github.com/JD-GenX/Uni-Layout)] <br>
 - SciPostLayout (BMVC 2024) [[Paper](https://arxiv.org/abs/2407.19787)] [[Download](https://huggingface.co/datasets/omron-sinicx/scipostlayout_v2)] <br>
@@ -58,6 +59,7 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- KeyBench (100 expert-authored presentations paired with multiple source papers, 2026) [[Paper](https://arxiv.org/abs/2611.33715)] [[Project](https://keydeck-slide.github.io/)] <br>
 - Slide2PPT-Bench (slide-image reconstruction evaluated on rendering and native editable objects, 2026) [[Paper](https://arxiv.org/abs/2611.25708)] <br>
 - ReDesign Figma-909 (edit replay on reconstructed design layers across 909 frames, ECCV 2026) [[Paper](https://arxiv.org/abs/2607.25565)] [[Dataset](https://huggingface.co/datasets/Jintae-Park/ReDesign-Figma909)] <br>
 - Beagle+ (canonicalized chart SVGs for reconstruction and editing, Chart2SVG, IEEE VIS 2026) [[Paper](https://arxiv.org/abs/2608.26544)] [[Dataset](https://huggingface.co/datasets/syslocker/Beagle_Plus)] <br>

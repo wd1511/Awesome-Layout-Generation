@@ -14,6 +14,8 @@
 
 ## 2026
 
+- [KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization](https://arxiv.org/abs/2611.33715) · arXiv 2026
+- [FolioWeaver: A LayerGraph-Grounded Agent for Layered Image Generation and Editing](https://arxiv.org/abs/2611.30067) · arXiv 2026
 - [Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement](https://arxiv.org/abs/2611.25708) · arXiv 2026
 - [PosterCraft: Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework](https://proceedings.iclr.cc/paper_files/paper/2026/hash/68d88dcd1e1917c74993902073f08e40-Abstract-Conference.html) · ICLR 2026
 - [CreatiDesign: A Unified Multi-Conditional Diffusion Transformer for Creative Graphic Design](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b46b78c353f672d83997d4cce5f1b0fb-Abstract-Conference.html) · ICLR 2026
@@ -21,8 +23,8 @@
 - [PosterCopilot: Toward Layout Reasoning and Controllable Editing for Professional Graphic Design](https://doi.org/10.1007/978-3-032-37450-9_14) · ECCV 2026
 - [SIMPLEPOSTER: A SIMPLE BASELINE FOR PRODUCT POSTER GENERATION](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_SIMPLEPOSTER_A_SIMPLE_BASELINE_FOR_PRODUCT_POSTER_GENERATION_CVPR_2026_paper.html) · CVPR 2026
 - [PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow](https://openaccess.thecvf.com/content/CVPR2026/html/Shuai_PSDesigner_Automated_Graphic_Design_with_a_Human-Like_Creative_Workflow_CVPR_2026_paper.html) · CVPR 2026
-- [PosterVerse: A Full-Workflow Framework for Commercial-Grade Poster Generation with HTML-Based Scalable Typography](https://arxiv.org/abs/2601.03993) · AAAI 2026
-- [AutoPP: Towards Automated Product Poster Generation and Optimization](https://arxiv.org/abs/2512.21921) · AAAI 2026
+- [PosterVerse: A Full-Workflow Framework for Commercial-Grade Poster Generation with HTML-Based Scalable Typography](https://doi.org/10.1609/aaai.v40i9.37656) · AAAI 2026
+- [AutoPP: Towards Automated Product Poster Generation and Optimization](https://doi.org/10.1609/aaai.v40i5.37377) · AAAI 2026
 - [Learning priority-aware controllable poster layout generation](https://www.sciencedirect.com/science/article/pii/S0031320326004632) · Pattern Recognition 2026
 - [PanelLayout: Story-Aware Hierarchical Panel Layout Generation via Synchronized Diffusion](https://doi.org/10.1145/3767308.3835438) · ACMMM 2026
 - [GAN-based Domain Adaptation for Image-aware Layout Generation in Advertising Poster Design](https://arxiv.org/abs/2604.07409) · IEEE TPAMI 2026
@@ -36,8 +38,8 @@
 - [Beyond Atomic Layouts: Compositional Design Understanding with Vision-Language Models](https://doi.org/10.1007/978-3-032-37435-6_12) · ECCV 2026
 - [PosterReward: Unlocking Accurate Evaluation for High-Quality Graphic Design Generation](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_PosterReward_Unlocking_Accurate_Evaluation_for_High-Quality_Graphic_Design_Generation_CVPR_2026_paper.html) · CVPR 2026
 - [PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PosterOmni_Generalized_Artistic_Poster_Creation_via_Task_Distillation_and_Unified_CVPR_2026_paper.html) · CVPR 2026
-- [UniLayDiff: A Unified Diffusion Transformer for Content-Aware Layout Generation](https://arxiv.org/abs/2512.08897) · CVPR 2026 Findings
-- [SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts](https://arxiv.org/abs/2511.22490) · CVPR 2026 Findings
+- [UniLayDiff: A Unified Diffusion Transformer for Content-Aware Layout Generation](https://openaccess.thecvf.com/content/CVPR2026F/html/Liu_UniLayDiff_A_Unified_Diffusion_Transformer_for_Content-Aware_Layout_Generation_CVPRF_2026_paper.html) · CVPR 2026 Findings
+- [SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts](https://openaccess.thecvf.com/content/CVPR2026F/html/Inadumi_SciPostGen_Bridging_the_Gap_between_Scientific_Papers_and_Poster_Layouts_CVPRF_2026_paper.html) · CVPR 2026 Findings
 - [PosterForest: Hierarchical Multi-Agent Collaboration for Scientific Poster Generation](https://aclanthology.org/2026.acl-long.15/) · ACL 2026
 - [PosterDuet: Co-Evolving Design Generation and Reward Optimization for Product Poster Synthesis](https://openreview.net/forum?id=8v51RaMEuy) · NeurIPS 2026 (accepted)
 - [A Diagnostic Benchmark for Layered Layout and Template-Variant Reasoning](https://openreview.net/forum?id=GVMikNSGQx) · NeurIPS 2026 (accepted)
@@ -54,13 +56,15 @@
 - [Brief2Design: A Multi-phased, Compositional Approach to Prompt-based Graphic Design](https://arxiv.org/abs/2604.11019) · arXiv 2026
 - [DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation](https://arxiv.org/abs/2602.23438) · arXiv 2026
 - [Designer-RSI: Evolving Procedural Memory from User Traffic for Agentic Graphic Design](https://arxiv.org/abs/2609.22086) · NeurIPS 2026 (CLEA Workshop)
-- [PosterGen: Aesthetic-Aware Multi-Modal Paper-to-Poster Generation via Multi-Agent LLMs](https://arxiv.org/abs/2508.17188) · CVPR 2026 Findings
+- [PosterGen: Aesthetic-Aware Multi-Modal Paper-to-Poster Generation via Multi-Agent LLMs](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhang_PosterGen_Aesthetic-Aware_Multi-Modal_Paper-to-Poster_Generation_Via_Multi-Agent_LLMs_CVPRF_2026_paper.html) · CVPR 2026 Findings
 - [InfoAlign: A Human-AI Co-Creation System for Storytelling with Infographics](https://arxiv.org/abs/2602.22901) · CHI 2026
 - [MaterialVellum: Steering Generative AI by Leveraging Expressive Material Affordances to Form Design Constraints](https://arxiv.org/abs/2611.01800) · UIST 2026
 - [Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising](https://doi.org/10.1007/978-3-032-37335-9_20) · ECCV 2026
 - [SlideForge: Controllable Editing of Slides as Structured Artifacts](https://aclanthology.org/2026.emnlp-main.1690/) · EMNLP 2026
+- [Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations](https://arxiv.org/abs/2611.28010) · WSDM 2027 Findings (accepted, preprint 2026)
+- [Measuring Human-AI and AI-AI Teams in Multi-turn Layout Creation](https://arxiv.org/abs/2611.28025) · NeurIPS 2026 Workshop on Human-AI Coevolution
 - [EvoDesign: Agentic Editable Diagram Creation via Design Expertise Evolution](https://arxiv.org/abs/2604.09568) · NeurIPS 2026 (accepted)
-- [SlideGen: Collaborative Multimodal Agents for Scientific Slide Generation](https://arxiv.org/abs/2512.04529) · ACMMM 2026
+- [SlideGen: Collaborative Multimodal Agents for Scientific Slide Generation](https://doi.org/10.1145/3767308.3835435) · ACMMM 2026
 - [SlidesGen-Bench: Evaluating Slides Generation via Computational and Quantitative Metrics](https://aclanthology.org/2026.emnlp-main.1482/) · EMNLP 2026
 - [SciForma: Structure-Faithful Generation of Scientific Diagrams](https://arxiv.org/abs/2607.18091) · SIGGRAPH Asia 2026 Technical Papers (accepted)
 - [StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation](https://doi.org/10.1145/3829340.3842365) · SIGGRAPH Asia 2026 Technical Papers (accepted)

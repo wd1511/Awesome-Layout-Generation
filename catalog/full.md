@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-11-22.**
+**Last updated: 2026-11-26.**
 
 ## Datasets
 
@@ -23,6 +23,7 @@
 
 ### Poster and Graphic Design Datasets
 
+- LayerFolio (100,377 human-reviewed layered scenes with compositing graphs and RGBA assets, 2026) [[Paper](https://arxiv.org/abs/2611.30067)] [[Dataset](https://huggingface.co/datasets/FolioWeaver/LayerFolio)] <br>
 - CGL Dataset v2 (CIKM 2023) [[Paper](https://arxiv.org/abs/2306.09086)] [[Github](https://github.com/liuan0803/RADM?tab=readme-ov-file)] [[Download](https://github.com/liuan0803/RADM?tab=readme-ov-file)] <br>
 - Layout-HF100k (Uni-Layout, ACMMM 2025) [[Paper](https://arxiv.org/abs/2508.02374)] [[Github / Data](https://github.com/JD-GenX/Uni-Layout)] <br>
 - SciPostLayout (BMVC 2024) [[Paper](https://arxiv.org/abs/2407.19787)] [[Download](https://huggingface.co/datasets/omron-sinicx/scipostlayout_v2)] <br>
@@ -56,6 +57,7 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- KeyBench (100 expert-authored presentations paired with multiple source papers, 2026) [[Paper](https://arxiv.org/abs/2611.33715)] [[Project](https://keydeck-slide.github.io/)] <br>
 - Slide2PPT-Bench (slide-image reconstruction evaluated on rendering and native editable objects, 2026) [[Paper](https://arxiv.org/abs/2611.25708)] <br>
 - ReDesign Figma-909 (edit replay on reconstructed design layers across 909 frames, ECCV 2026) [[Paper](https://arxiv.org/abs/2607.25565)] [[Dataset](https://huggingface.co/datasets/Jintae-Park/ReDesign-Figma909)] <br>
 - Beagle+ (canonicalized chart SVGs for reconstruction and editing, Chart2SVG, IEEE VIS 2026) [[Paper](https://arxiv.org/abs/2608.26544)] [[Dataset](https://huggingface.co/datasets/syslocker/Beagle_Plus)] <br>
@@ -81,6 +83,41 @@
 - MotionGraphicsBench (SVG motion editing with programmatic spatial, appearance and temporal verification, 2026) [[Paper](https://arxiv.org/abs/2611.10592)] [[Project](https://motion-graphics-bench.github.io/)] <br>
 
 ## 2026
+
+**KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization** <br>
+*Tarik Can Ozden, Sachidanand VS, Ram Prakash Reddy Motati, Ozgur Kara, Dilek Hakkani-Tür, Junho Kim, James Matthew Rehg.* <br>
+arXiv 2026, University of Illinois Urbana-Champaign <br>
+**Scientific Poster / Slide Generation** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.33715)]
+[[Project](https://keydeck-slide.github.io/)] <br>
+
+**Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations** <br>
+*Wenrui Zhou, Jiashun Liu, Sujie Hu, Bang Liu, Ling Pan.* <br>
+arXiv 2026, accepted to WSDM 2027 Findings, The Hong Kong University of Science and Technology & Tsinghua University & Mila & Université de Montréal <br>
+**Scientific Poster / Slide Generation** **Graphic Design Editing** **LLM-based** [[Paper](https://arxiv.org/abs/2611.28010)]
+[[Github](https://github.com/William030422/WSDM27-SlidesWeaver)] <br>
+
+**Measuring Human-AI and AI-AI Teams in Multi-turn Layout Creation** <br>
+*Rajvir Singh Naginder Singh Virdi, Yewen Pu.* <br>
+NeurIPS 2026 Workshop on Human-AI Coevolution, Nanyang Technological University <br>
+**Content-Agnostic** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.28025)] <br>
+
+**Asset-Grounded Screenshot-to-Code: Bridging the Visual Asset Gap in UI Generation** <br>
+*Xiaodong Li, Songlin Bai, Jiarui Yu, Hande Dong, Qiang Lin, Jipeng Li, Biqing Zeng.* <br>
+BMVC 2026, South China Normal University & Tencent & The University of Hong Kong <br>
+**Content-Aware** **Graphic Design Generation** [[PDF](https://www.bmva-archive.org.uk/bmvc/2026/assets/papers/00059.pdf)]
+[[Proceedings](https://bmvc2026.bmva.org/proceedings/papers/paper_00059/)] <br>
+
+**FolioWeaver: A LayerGraph-Grounded Agent for Layered Image Generation and Editing** <br>
+*Wentao Lu, Shengzhe Cui, Xihao Wu, Dingxin Yan, Yixuan Qin, Pengfei Fang.* <br>
+arXiv 2026, Southeast University <br>
+**Graphic Design Generation** **Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.30067)]
+[[Dataset](https://huggingface.co/datasets/FolioWeaver/LayerFolio)] <br>
+
+**Dynamics-Inspired Diffusion for Foreground-Preserving Document Background Editing** <br>
+*Taewon Kang, Yu Shen, Ming C. Lin.* <br>
+ACCV 2026 (accepted), University of Maryland, College Park & Adobe Research <br>
+**Content-Aware** **Graphic Design Editing** [[Paper](https://arxiv.org/abs/2601.21857)]
+[[Conference](https://accv2026.org/accepted-papers/)] <br>
 
 **Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement** <br>
 *Baoliang Chen, Xinlong Bu, Lingyu Zhu, Xiangjie Sui.* <br>
@@ -302,6 +339,7 @@ ACMMM 2026, Institute of Software, Chinese Academy of Sciences & OPPO AI Center 
 *Xin Liang, Zhilin Zhang, Xiang Zhang, Haoran Su, Yiwei Xu, Siqi Sun, Chenyu You.* <br>
 ACMMM 2026, Stony Brook University & New York University & University of British Columbia & University of California, Los Angeles & Fudan University <br>
 **Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2512.04529)]
+[[Proceedings](https://doi.org/10.1145/3767308.3835435)]
 [[Conference](https://2026.acmmm.org/site/technical-programme.html)]
 [[Project](https://y-research-sbu.github.io/SlideGen/)]
 [[Github](https://github.com/Y-Research-SBU/SlideGen)] <br>
@@ -684,8 +722,9 @@ arXiv 2026, Kuaishou Technology & University of Chinese Academy of Sciences & In
 
 **Mise-en-Scène: Implicit Layout Emergence in Diffusion Transformers for Human-AI Design Co-Creation** <br>
 *Zipeng Xu, Ryan Murdock, Umberto Michieli.* <br>
-ECCV 2026 Workshops, Canva Research <br>
-**Graphic Design Generation** [[Paper](https://arxiv.org/abs/2608.19000)] <br>
+ECCV 2026 Human-AI Co-Creation Workshop (Best Paper), Canva Research <br>
+**Graphic Design Generation** [[Paper](https://arxiv.org/abs/2608.19000)]
+[[Workshop](https://human-ai-co-creation.github.io/workshop/)] <br>
 
 **PosterText: Towards Unified Visual Text Generation and Editing for E-commerce Poster** <br>
 *Xiaoan Liu, Lichen Ma, Zipeng Guo, Yu He, Xiaoyan Su, Shaojie Guo, Jingling Fu, Xiaolong Fu, Hao Yang, Tongxuan Liu, Yu Guo, Fei Wang, Xinyi Liu, Yongjun Zhang, Junshi Huang.* <br>
@@ -701,7 +740,8 @@ arXiv 2026, Tsinghua University & Tongji University & Shanghai Jiao Tong Univers
 **SG-Layout: Structured Scene Graph-Guided Layout Generation with LLMs** <br>
 *Junsheng Wang, Chao Chen, Mengying Xie, Mingyan Li, Fuqiang Gu.* <br>
 WAICA 2026, Chongqing University, Chongqing, China <br>
-**Content-Agnostic** **LLM-based** [[Paper](https://arxiv.org/abs/2608.01106)] <br>
+**Content-Agnostic** **LLM-based** [[Paper](https://arxiv.org/abs/2608.01106)]
+[[Conference](https://waica2026.worldaic.com.cn/program/accepted-paper-list-main-conference/)] <br>
 
 **StructuredEdit: Constraint-Aware Graphic Design Editing via Differentiable Parameter Propagation** <br>
 *Veeramanohar Avudaiappan, Ritwik Murali.* <br>
@@ -786,7 +826,8 @@ NeurIPS 2026 (accepted), Lica World <br>
 **iPoster: Content-Aware Layout Generation for Interactive Poster Design via Graph-Enhanced Diffusion Models** <br>
 *Xudong Zhou, Jinyuan Liang, Qiuyi Guo, Guozheng Li.* <br>
 CHI EA 2026, Beijing Institute of Technology, Beijing, China <br>
-**Content-Aware** [[Paper](https://arxiv.org/abs/2603.29469)] <br>
+**Content-Aware** [[Paper](https://arxiv.org/abs/2603.29469)]
+[[Proceedings](https://doi.org/10.1145/3772363.3799094)] <br>
 
 **PosterIQ: A Design Perspective Benchmark for Poster Understanding and Generation** <br>
 *Yuheng Feng, Wen Zhang, Haodong Duan, Xingxing Zou.* <br>
@@ -872,6 +913,7 @@ Findings of EMNLP 2026, School of Data Science and Engineering, East China Norma
 *Junle Liu, Peirong Zhang, Yuyi Zhang, Pengyu Yan, Hui Zhou, Xinyue Zhou, Fengjun Guo, Lianwen Jin.* <br>
 AAAI 2026, South China University of Technology & Intsig Information Co., Ltd. & INTSIG-SCUT Joint Lab on Document Analysis and Recognition <br>
 **Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2601.03993)]
+[[Proceedings](https://doi.org/10.1609/aaai.v40i9.37656)]
 [[Github](https://github.com/wuhaer/PosterVerse)] <br>
 
 **PSDesigner: Automated Graphic Design with a Human-Like Creative Workflow** <br>
@@ -890,6 +932,7 @@ ICLR 2026, Peking University & Microsoft Research Asia & Microsoft & Central Sou
 *Jiahao Fan, Yuxin Qin, Wei Feng, Yanyin Chen, Yaoyu Li, Ao Ma, Yixiu Li, Li Zhuang, Haoyi Bian, Zheng Zhang, Jingjing Lv, Junjie Shen, Ching Law.* <br>
 AAAI 2026, JD.com <br>
 **Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2512.21921)]
+[[Proceedings](https://doi.org/10.1609/aaai.v40i5.37377)]
 [[Github](https://github.com/JD-GenX/AutoPP)] <br>
 
 **Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition** <br>
@@ -902,12 +945,14 @@ CVPR 2026, HKUST(GZ) Alibaba HKUST <br>
 **UniLayDiff: A Unified Diffusion Transformer for Content-Aware Layout Generation** <br>
 *Zeyang Liu, Le Wang, Sanping Zhou, Yuxuan Wu, Xiaolong Sun, Gang Hua, Haoxiang Li.* <br>
 CVPR 2026 Findings, College of Artificial Intelligence, Xi’an Jiaotong University Amazon.com, Inc. Pixocial Technology <br>
-**Content-Aware** [[Paper](https://arxiv.org/abs/2512.08897)] <br>
+**Content-Aware** [[Paper](https://arxiv.org/abs/2512.08897)]
+[[Proceedings](https://openaccess.thecvf.com/content/CVPR2026F/html/Liu_UniLayDiff_A_Unified_Diffusion_Transformer_for_Content-Aware_Layout_Generation_CVPRF_2026_paper.html)] <br>
 
 **SciPostGen: Bridging the Gap between Scientific Papers and Poster Layouts** <br>
 *Shun Inadumi, Shohei Tanaka, Tosho Hirasawa, Atsushi Hashimoto, Koichiro Yoshino, Yoshitaka Ushiku.* <br>
 CVPR 2026 Findings, OMRON SINIC X Corp & NAIST & The University of Osaka <br>
 **Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2511.22490)]
+[[Proceedings](https://openaccess.thecvf.com/content/CVPR2026F/html/Inadumi_SciPostGen_Bridging_the_Gap_between_Scientific_Papers_and_Poster_Layouts_CVPRF_2026_paper.html)]
 [[Project](https://omron-sinicx.github.io/paper2layout/)] <br>
 
 **SkyReels-Text: Fine-Grained Font-Controllable Text Editing for Poster Design** <br>
@@ -935,6 +980,7 @@ ACL 2026, KAIST & Yonsei University <br>
 *Zhilin Zhang, Xiang Zhang, Jiaqi Wei, Yiwei Xu, Chenyu You.* <br>
 CVPR 2026 Findings, Stony Brook University & New York University & University of British Columbia & Zhejiang University & University of California, Los Angeles <br>
 **Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2508.17188)]
+[[Proceedings](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhang_PosterGen_Aesthetic-Aware_Multi-Modal_Paper-to-Poster_Generation_Via_Multi-Agent_LLMs_CVPRF_2026_paper.html)]
 [[Project](https://Y-Research-SBU.github.io/PosterGen)]
 [[Github](https://github.com/Y-Research-SBU/PosterGen)] <br>
 

@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-11-26.**
+**Last updated: 2026-12-01.**
 
 ## Datasets
 
@@ -30,7 +30,7 @@
 - GenPoster-100K (SEGA, ICCV 2025) [[Paper](https://arxiv.org/abs/2510.15749)] [[Project](https://brucew91.github.io/SEGA.github.io/)] [[Dataset](https://github.com/BruceW91/SEGA/tree/main/GenPoster-100K_Dataset)] <br>
 - LICA: Layered Image Composition Annotations (2026) [[Paper](https://arxiv.org/abs/2603.16098)] [[Github](https://github.com/purvanshi-lica/lica-dataset)] [[Download](https://huggingface.co/datasets/lica-world/lica-dataset)] <br>
 - SciGA-145k (graphical-abstract selection, recommendation and generation research, CVPR Findings 2026) [[Paper](https://arxiv.org/abs/2507.02212)] [[Project](https://iyatomilab.github.io/SciGA/)] [[Dataset](https://huggingface.co/datasets/iyatomilab/SciGA)] <br>
-- SciFormaData-700K (scientific-diagram generation pairs and editing triplets, SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2607.18091)] [[Dataset](https://huggingface.co/datasets/microsoft/SciFormaData-700K)] <br>
+- SciFormaData-700K (scientific-diagram generation pairs and editing triplets, SIGGRAPH Asia 2026) [[Paper](https://doi.org/10.1145/3829340.3842172)] [[Dataset](https://huggingface.co/datasets/microsoft/SciFormaData-700K)] <br>
 - Sketch-to-Layout datasets (ICCV 2025 Workshops) [[Paper](https://arxiv.org/abs/2510.27632)] [[Github / Data](https://github.com/google-deepmind/sketch_to_layout)] <br>
 - MCSketch8K (editable vector assets and compositional layouts, SketchDirector, 2026) [[Paper](https://arxiv.org/abs/2610.41260)] [[Project](https://yiki77.github.io/SketchDirector/)] <br>
 - LayerEditor-100K (paired instruction-driven edits with ordered RGBA layers, 2026) [[Paper](https://arxiv.org/abs/2610.24738)] <br>
@@ -38,6 +38,7 @@
 
 ### Design Evaluation and Scientific Poster Benchmarks
 
+- VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
 - Paper2Poster benchmark (NeurIPS 2025) [[Paper](https://arxiv.org/abs/2505.21497)] [[Project](https://paper2poster.github.io/)] [[Github / Data](https://github.com/Paper2Poster/Paper2Poster)] <br>
 - P2P benchmark (ICLR 2026) [[Paper](https://arxiv.org/abs/2505.17104)] [[Github](https://github.com/multimodal-art-projection/P2P)] <br>
 - Graphic-Design-Bench (NeurIPS 2026, accepted) [[Paper](https://arxiv.org/abs/2604.04192)] [[Github](https://github.com/purvanshi/lica-bench)] <br>
@@ -57,6 +58,9 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- ReelCodeBench (420 motion-graphics videos for program reconstruction and instruction-based editing, 2026) [[Paper](https://arxiv.org/abs/2611.36565)] [[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)] <br>
+- ChallengeSVG (complex multi-object scenes for editable SVG animation, LiveSVG, SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2605.30174)] <br>
+- SketchForge-Bench (64 raster illustrations for evaluating editable vector sketches, SIGGRAPH Asia 2026 Technical Communications) [[Project](https://khangcntn123.github.io/SketchForge/)] <br>
 - KeyBench (100 expert-authored presentations paired with multiple source papers, 2026) [[Paper](https://arxiv.org/abs/2611.33715)] [[Project](https://keydeck-slide.github.io/)] <br>
 - Slide2PPT-Bench (slide-image reconstruction evaluated on rendering and native editable objects, 2026) [[Paper](https://arxiv.org/abs/2611.25708)] <br>
 - ReDesign Figma-909 (edit replay on reconstructed design layers across 909 frames, ECCV 2026) [[Paper](https://arxiv.org/abs/2607.25565)] [[Dataset](https://huggingface.co/datasets/Jintae-Park/ReDesign-Figma909)] <br>
@@ -69,7 +73,7 @@
 - CanvasBench (editable diagram creation, EvoDesign, NeurIPS 2026, accepted) [[Paper](https://arxiv.org/abs/2604.09568)] [[Github](https://github.com/GeminiLight/EvoDesign)] <br>
 - DrawAI-Bench (raster-to-editable reconstruction of figures, slides, posters and diagrams, 2026) [[Paper](https://arxiv.org/abs/2608.00548)] [[Project](https://drawai.renaissancemind.ai/)] [[Github](https://github.com/Renaissance-Mind/DrawAI)] [[Dataset (Lite)](https://huggingface.co/datasets/caopu/DrawAI-Bench-Lite)] <br>
 - VeriEdit-Bench (structured-asset editing, 2026) [[Paper](https://arxiv.org/abs/2610.04381)] [[Github / Data](https://github.com/flare200020/VeriEdit-Bench)] <br>
-- SciFormaBench-2K (component, arrow and text fidelity in scientific diagrams, SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2607.18091)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
+- SciFormaBench-2K (component, arrow and text fidelity in scientific diagrams, SIGGRAPH Asia 2026) [[Paper](https://doi.org/10.1145/3829340.3842172)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
 - PPTBench (editable scientific-diagram reconstruction, 2026) [[Paper](https://arxiv.org/abs/2609.29718)] [[Project](https://lab.einsia.ai/pptbench)] <br>
 - DeckEdit-Bench (shape-level slide editing and preservation, EditPPT, 2026) [[Paper](https://arxiv.org/abs/2608.20381)] [[Dataset](https://huggingface.co/datasets/EditPPT/DECKEDIT-BENCH)] <br>
 - TransEdit-Bench (transparent image editing, Qwen-Image-Layered 1.5, EMNLP 2026) [[Paper](https://aclanthology.org/2026.emnlp-main.2409/)] <br>
@@ -83,6 +87,69 @@
 - MotionGraphicsBench (SVG motion editing with programmatic spatial, appearance and temporal verification, 2026) [[Paper](https://arxiv.org/abs/2611.10592)] [[Project](https://motion-graphics-bench.github.io/)] <br>
 
 ## 2026
+
+**VASP: Visual-anchored Agent for Scientific Poster Generation** <br>
+*Huihan Wang, Jiatian Chen, Yiming Li, Siyuan Zhang, Yanhui Hong, Nan Wang.* <br>
+arXiv 2026, DP Technology & The Hong Kong Polytechnic University & Beihang University <br>
+**Scientific Poster / Slide Generation** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.36048)]
+[[Github](https://github.com/WTHH031230/VASP)]
+[[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
+
+**ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?** <br>
+*Hohin Kwan, Hongyu Li, Hao Yu, Chi Hsu Tsai, Pei Yang, Houyuan Chen, Si Liu, Anyi Rao.* <br>
+arXiv 2026, HKUST MMLab & Beihang University & Tsinghua University & Peking University <br>
+**Graphic Design Editing** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.36565)]
+[[Project](https://mrakas.github.io/reelcode/)]
+[[Github](https://github.com/Mrakas/reelcode)]
+[[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)] <br>
+
+**Underdraw: Curve-Space Completion for Amodal Image Vectorization** <br>
+*Mengnan Jiang, Eva Heckert, Michele Franco Adesso, Antonio Haas, Grace Li Zhang.* <br>
+arXiv 2026, Mercedes-Benz & Technische Universität Darmstadt <br>
+**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2611.36075)] <br>
+
+**LiveSVG: Zero-Shot SVG Animation via Video Generation** <br>
+*Matan Levy, Ran Margolin, Bar Cavia, Dvir Samuel, Yael Pritch, Shmuel Peleg, Alex Rav Acha, Ariel Shamir, Dani Lischinski.* <br>
+SIGGRAPH Asia 2026 Conference Papers, Google & The Hebrew University of Jerusalem & Bar-Ilan University & Reichman University <br>
+**Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2605.30174)]
+[[Proceedings](https://doi.org/10.1145/3829340.3842284)] <br>
+
+**AdMuse: Skill-Guided Creative Advertising Image Generation** <br>
+*Minyan Luo, Yuxin Zhang, Meng Zhao, Xincan Wang, Fuzhang Wu, Tong-Yee Lee, Oliver Deussen, Fan Tang, Weiming Dong.* <br>
+SIGGRAPH Asia 2026 Technical Communications, Chinese Academy of Sciences (Institute of Automation, Institute of Software and Institute of Computing Technology) & University of Chinese Academy of Sciences & Shanghai Theatre Academy & National Cheng Kung University & University of Konstanz <br>
+**Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2610.40190)]
+[[Proceedings](https://doi.org/10.1145/3829339.3847841)] <br>
+
+**SketchForge: Training-Free Scene-to-Vector Sketching via Decoupled Structure and Texture Optimization** <br>
+*Quang-Thinh Nguyen, Duy-Khang Do, Hien Trinh, Tam V. Nguyen, Minh-Triet Tran, Trung-Nghia Le.* <br>
+SIGGRAPH Asia 2026 Technical Communications, University of Science, Ho Chi Minh City & Vietnam National University, Ho Chi Minh City & University of Dayton <br>
+**Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.00253)]
+[[Proceedings](https://doi.org/10.1145/3829339.3847862)]
+[[Project](https://khangcntn123.github.io/SketchForge/)] <br>
+
+**Convention-Aware Creative Synthesis via Diffusion for Design Domains** <br>
+*Bumsoo Kim, Sanghyun Seo.* <br>
+SIGGRAPH Asia 2026 Technical Communications, Chung-Ang University <br>
+**Graphic Design Generation** [[Proceedings](https://doi.org/10.1145/3829339.3847844)]
+[[Project](https://bumsookim00.com/ConvArt/)] <br>
+
+**Design Decision Attribution in AI-Generated Graphic Design: A Study Across LLMs, VLMs, and Image Generators** <br>
+*Veeramanohar Avudaiappan, Sharath S R, Ritwik Murali.* <br>
+SIGGRAPH Asia 2026 Posters, Canva & Amrita Vishwa Vidyapeetham <br>
+**Dataset / Evaluation** **LLM-based** [[Proceedings](https://doi.org/10.1145/3829333.3847959)]
+[[Conference](https://sa2026.conference-schedule.org/presentation/?id=pos_334&sess=sess170)] <br>
+
+**Remembered or Forgotten? Measuring Post-Exposure Persistence for Graphic Design Posters** <br>
+*Veeramanohar Avudaiappan, Ritwik Murali, Nithiesh P. Natarajan, Sakthivel Saravanathangam.* <br>
+SIGGRAPH Asia 2026 Posters, Canva & Amrita Vishwa Vidyapeetham <br>
+**Dataset / Evaluation** [[Proceedings](https://doi.org/10.1145/3829333.3847956)]
+[[Conference](https://sa2026.conference-schedule.org/presentation/?id=pos_330&sess=sess170)] <br>
+
+**FlatVector: Part-Decomposed Vectorization of Fashion Flats** <br>
+*Doyeon Kong.* <br>
+SIGGRAPH Asia 2026 Posters, Cornell University <br>
+**Graphic Design Editing** [[Proceedings](https://doi.org/10.1145/3829333.3847911)]
+[[Conference](https://sa2026.conference-schedule.org/presentation/?id=pos_230&sess=sess170)] <br>
 
 **KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization** <br>
 *Tarik Can Ozden, Sachidanand VS, Ram Prakash Reddy Motati, Ozgur Kara, Dilek Hakkani-Tür, Junho Kim, James Matthew Rehg.* <br>
@@ -207,7 +274,7 @@ CVPR Findings 2026, Hosei University <br>
 
 **StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation** <br>
 *Zixun Sun, Yubo Dong, Hehe Fan.* <br>
-SIGGRAPH Asia 2026 Technical Papers (accepted), Zhejiang University <br>
+SIGGRAPH Asia 2026 Conference Papers, Zhejiang University <br>
 **Graphic Design Generation** **Graphic Design Editing** **LLM-based** [[Proceedings](https://doi.org/10.1145/3829340.3842365)]
 [[Conference](https://sa2026.conference-schedule.org/presentation/?id=papers_2622&sess=sess149)]
 [[Github](https://github.com/sealost/StructSVG)] <br>
@@ -220,7 +287,7 @@ arXiv 2026, Hosei University <br>
 
 **SciForma: Structure-Faithful Generation of Scientific Diagrams** <br>
 *Yuxuan Luo, Peng Zhang, Xinjie Zhang, Xun Guo, Zhouhui Lian, Yan Lu.* <br>
-SIGGRAPH Asia 2026 Technical Papers (accepted), Peking University & Zhejiang University & Microsoft Research Asia <br>
+SIGGRAPH Asia 2026 Conference Papers, Peking University & Zhejiang University & Microsoft Research Asia <br>
 **Graphic Design Generation** **Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2607.18091)]
 [[Proceedings](https://doi.org/10.1145/3829340.3842172)]
 [[Conference](https://sa2026.conference-schedule.org/presentation/?id=papers_1149&sess=sess149)]

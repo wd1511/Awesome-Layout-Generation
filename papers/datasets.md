@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-11-26.**
+**Last updated: 2026-12-01.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -32,7 +32,7 @@
 - GenPoster-100K (SEGA, ICCV 2025) [[Paper](https://arxiv.org/abs/2510.15749)] [[Project](https://brucew91.github.io/SEGA.github.io/)] [[Dataset](https://github.com/BruceW91/SEGA/tree/main/GenPoster-100K_Dataset)] <br>
 - LICA: Layered Image Composition Annotations (2026) [[Paper](https://arxiv.org/abs/2603.16098)] [[Github](https://github.com/purvanshi-lica/lica-dataset)] [[Download](https://huggingface.co/datasets/lica-world/lica-dataset)] <br>
 - SciGA-145k (graphical-abstract selection, recommendation and generation research, CVPR Findings 2026) [[Paper](https://arxiv.org/abs/2507.02212)] [[Project](https://iyatomilab.github.io/SciGA/)] [[Dataset](https://huggingface.co/datasets/iyatomilab/SciGA)] <br>
-- SciFormaData-700K (scientific-diagram generation pairs and editing triplets, SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2607.18091)] [[Dataset](https://huggingface.co/datasets/microsoft/SciFormaData-700K)] <br>
+- SciFormaData-700K (scientific-diagram generation pairs and editing triplets, SIGGRAPH Asia 2026) [[Paper](https://doi.org/10.1145/3829340.3842172)] [[Dataset](https://huggingface.co/datasets/microsoft/SciFormaData-700K)] <br>
 - Sketch-to-Layout datasets (ICCV 2025 Workshops) [[Paper](https://arxiv.org/abs/2510.27632)] [[Github / Data](https://github.com/google-deepmind/sketch_to_layout)] <br>
 - MCSketch8K (editable vector assets and compositional layouts, SketchDirector, 2026) [[Paper](https://arxiv.org/abs/2610.41260)] [[Project](https://yiki77.github.io/SketchDirector/)] <br>
 - LayerEditor-100K (paired instruction-driven edits with ordered RGBA layers, 2026) [[Paper](https://arxiv.org/abs/2610.24738)] <br>
@@ -40,6 +40,7 @@
 
 ### Design Evaluation and Scientific Poster Benchmarks
 
+- VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
 - Paper2Poster benchmark (NeurIPS 2025) [[Paper](https://arxiv.org/abs/2505.21497)] [[Project](https://paper2poster.github.io/)] [[Github / Data](https://github.com/Paper2Poster/Paper2Poster)] <br>
 - P2P benchmark (ICLR 2026) [[Paper](https://arxiv.org/abs/2505.17104)] [[Github](https://github.com/multimodal-art-projection/P2P)] <br>
 - Graphic-Design-Bench (NeurIPS 2026, accepted) [[Paper](https://arxiv.org/abs/2604.04192)] [[Github](https://github.com/purvanshi/lica-bench)] <br>
@@ -59,6 +60,9 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- ReelCodeBench (420 motion-graphics videos for program reconstruction and instruction-based editing, 2026) [[Paper](https://arxiv.org/abs/2611.36565)] [[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)] <br>
+- ChallengeSVG (complex multi-object scenes for editable SVG animation, LiveSVG, SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2605.30174)] <br>
+- SketchForge-Bench (64 raster illustrations for evaluating editable vector sketches, SIGGRAPH Asia 2026 Technical Communications) [[Project](https://khangcntn123.github.io/SketchForge/)] <br>
 - KeyBench (100 expert-authored presentations paired with multiple source papers, 2026) [[Paper](https://arxiv.org/abs/2611.33715)] [[Project](https://keydeck-slide.github.io/)] <br>
 - Slide2PPT-Bench (slide-image reconstruction evaluated on rendering and native editable objects, 2026) [[Paper](https://arxiv.org/abs/2611.25708)] <br>
 - ReDesign Figma-909 (edit replay on reconstructed design layers across 909 frames, ECCV 2026) [[Paper](https://arxiv.org/abs/2607.25565)] [[Dataset](https://huggingface.co/datasets/Jintae-Park/ReDesign-Figma909)] <br>
@@ -71,7 +75,7 @@
 - CanvasBench (editable diagram creation, EvoDesign, NeurIPS 2026, accepted) [[Paper](https://arxiv.org/abs/2604.09568)] [[Github](https://github.com/GeminiLight/EvoDesign)] <br>
 - DrawAI-Bench (raster-to-editable reconstruction of figures, slides, posters and diagrams, 2026) [[Paper](https://arxiv.org/abs/2608.00548)] [[Project](https://drawai.renaissancemind.ai/)] [[Github](https://github.com/Renaissance-Mind/DrawAI)] [[Dataset (Lite)](https://huggingface.co/datasets/caopu/DrawAI-Bench-Lite)] <br>
 - VeriEdit-Bench (structured-asset editing, 2026) [[Paper](https://arxiv.org/abs/2610.04381)] [[Github / Data](https://github.com/flare200020/VeriEdit-Bench)] <br>
-- SciFormaBench-2K (component, arrow and text fidelity in scientific diagrams, SIGGRAPH Asia 2026, accepted) [[Paper](https://arxiv.org/abs/2607.18091)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
+- SciFormaBench-2K (component, arrow and text fidelity in scientific diagrams, SIGGRAPH Asia 2026) [[Paper](https://doi.org/10.1145/3829340.3842172)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
 - PPTBench (editable scientific-diagram reconstruction, 2026) [[Paper](https://arxiv.org/abs/2609.29718)] [[Project](https://lab.einsia.ai/pptbench)] <br>
 - DeckEdit-Bench (shape-level slide editing and preservation, EditPPT, 2026) [[Paper](https://arxiv.org/abs/2608.20381)] [[Dataset](https://huggingface.co/datasets/EditPPT/DECKEDIT-BENCH)] <br>
 - TransEdit-Bench (transparent image editing, Qwen-Image-Layered 1.5, EMNLP 2026) [[Paper](https://aclanthology.org/2026.emnlp-main.2409/)] <br>

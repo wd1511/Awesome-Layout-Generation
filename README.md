@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-11-26.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-01.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,9 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 
 ## 2026
 
+- [VASP: Visual-anchored Agent for Scientific Poster Generation](https://arxiv.org/abs/2611.36048) · arXiv 2026
+- [AdMuse: Skill-Guided Creative Advertising Image Generation](https://doi.org/10.1145/3829339.3847841) · SIGGRAPH Asia 2026 Technical Communications
+- [LiveSVG: Zero-Shot SVG Animation via Video Generation](https://doi.org/10.1145/3829340.3842284) · SIGGRAPH Asia 2026 Conference Papers
 - [KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization](https://arxiv.org/abs/2611.33715) · arXiv 2026
 - [FolioWeaver: A LayerGraph-Grounded Agent for Layered Image Generation and Editing](https://arxiv.org/abs/2611.30067) · arXiv 2026
 - [Slide2PPT: Native PowerPoint Reconstruction with Localization-Guided Refinement](https://arxiv.org/abs/2611.25708) · arXiv 2026
@@ -76,8 +79,8 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 - [EvoDesign: Agentic Editable Diagram Creation via Design Expertise Evolution](https://arxiv.org/abs/2604.09568) · NeurIPS 2026 (accepted)
 - [SlideGen: Collaborative Multimodal Agents for Scientific Slide Generation](https://doi.org/10.1145/3767308.3835435) · ACMMM 2026
 - [SlidesGen-Bench: Evaluating Slides Generation via Computational and Quantitative Metrics](https://aclanthology.org/2026.emnlp-main.1482/) · EMNLP 2026
-- [SciForma: Structure-Faithful Generation of Scientific Diagrams](https://arxiv.org/abs/2607.18091) · SIGGRAPH Asia 2026 Technical Papers (accepted)
-- [StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation](https://doi.org/10.1145/3829340.3842365) · SIGGRAPH Asia 2026 Technical Papers (accepted)
+- [SciForma: Structure-Faithful Generation of Scientific Diagrams](https://doi.org/10.1145/3829340.3842172) · SIGGRAPH Asia 2026 Conference Papers
+- [StructSVG: Tree-Graph Guided Multi-Agent Text-to-SVG Generation](https://doi.org/10.1145/3829340.3842365) · SIGGRAPH Asia 2026 Conference Papers
 - [VisEditBench: A Benchmark for Vector-Format Diagram Editing with Visual Instructions](https://openreview.net/forum?id=e4d9v8gOoV) · NeurIPS 2026 (accepted)
 - [Qwen-Image-Layered 1.5: Unified Image Generation and Editing with Native Transparency Awareness](https://aclanthology.org/2026.emnlp-main.2409/) · EMNLP 2026
 - [Lang-SVG: Hierarchical Image Vectorization with Language Priors](https://arxiv.org/abs/2611.15941) · NeurIPS 2026 (accepted)

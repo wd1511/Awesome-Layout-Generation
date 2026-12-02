@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-12-01.**
+**Last updated: 2026-12-02.**
 
 ## Datasets
 
@@ -16,6 +16,7 @@
 
 ### Document and Interface Datasets
 
+- CalliCanvasBench (347 cases for full-page Chinese calligraphy layout and rendering, 2026) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
 - WebUI Dataset (CHI 2023) [[Paper](https://arxiv.org/abs/2301.13280v1)] [[Download](https://uimodeling.github.io)] <br>
 - M6Doc Dataset (CVPR 2023) [[Paper](https://arxiv.org/abs/2305.08719)] [[Download](https://github.com/HCIILAB/M6Doc)] <br>
 - OmniDocLayout-1M (CVPR 2026) [[Paper](https://arxiv.org/abs/2510.26213)] [[Github](https://github.com/opendatalab/OmniDocLayout)] [[Download](https://huggingface.co/datasets/khr0516/OmniDocLayout-1M)] <br>
@@ -23,6 +24,8 @@
 
 ### Poster and Graphic Design Datasets
 
+- NIV (over one million variable-font tuples derived from Google Fonts, NeurIPS 2026) [[Paper](https://arxiv.org/abs/2606.05261)] [[Dataset](https://huggingface.co/datasets/ndvb/NIV)] <br>
+- LineArtOut-1K (1,024 sketch and reference-style combinations for vector outpainting, 2026) [[Paper](https://arxiv.org/abs/2611.00245)] [[Project](https://khangcntn123.github.io/SketchBloom/)] <br>
 - LayerFolio (100,377 human-reviewed layered scenes with compositing graphs and RGBA assets, 2026) [[Paper](https://arxiv.org/abs/2611.30067)] [[Dataset](https://huggingface.co/datasets/FolioWeaver/LayerFolio)] <br>
 - CGL Dataset v2 (CIKM 2023) [[Paper](https://arxiv.org/abs/2306.09086)] [[Github](https://github.com/liuan0803/RADM?tab=readme-ov-file)] [[Download](https://github.com/liuan0803/RADM?tab=readme-ov-file)] <br>
 - Layout-HF100k (Uni-Layout, ACMMM 2025) [[Paper](https://arxiv.org/abs/2508.02374)] [[Github / Data](https://github.com/JD-GenX/Uni-Layout)] <br>
@@ -58,6 +61,8 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- VFIG-Data (66K scientific figure and SVG pairs, NeurIPS 2026) [[Paper](https://arxiv.org/abs/2603.24575)] [[Dataset](https://huggingface.co/datasets/QijiaHe/VFIG-Data)] <br>
+- Slide P2V-Bench (108 scientific paper and presentation-video pairs, NeurIPS 2026) [[Conference](https://neurips.cc/virtual/2026/poster/139394)] [[Dataset](https://www.kaggle.com/datasets/luciferhuangg/slide-p2v-benchmark)] <br>
 - ReelCodeBench (420 motion-graphics videos for program reconstruction and instruction-based editing, 2026) [[Paper](https://arxiv.org/abs/2611.36565)] [[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)] <br>
 - ChallengeSVG (complex multi-object scenes for editable SVG animation, LiveSVG, SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2605.30174)] <br>
 - SketchForge-Bench (64 raster illustrations for evaluating editable vector sketches, SIGGRAPH Asia 2026 Technical Communications) [[Project](https://khangcntn123.github.io/SketchForge/)] <br>
@@ -87,6 +92,88 @@
 - MotionGraphicsBench (SVG motion editing with programmatic spatial, appearance and temporal verification, 2026) [[Paper](https://arxiv.org/abs/2611.10592)] [[Project](https://motion-graphics-bench.github.io/)] <br>
 
 ## 2026
+
+**Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors** <br>
+*Guian Fang, Mengsha Liu, Mike Zheng Shou.* <br>
+AAAI 2027 (accepted), National University of Singapore & Nanyang Technological University <br>
+**Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2612.02439)]
+[[Project](https://enderfga.cn/Agent2Figure/)]
+[[Github](https://github.com/Enderfga/Agent2Figure)] <br>
+
+**CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References** <br>
+*Junming Chen, Yuxuan Luo, Zhouhui Lian.* <br>
+arXiv 2026, Zhejiang University & Peking University <br>
+**Content-Aware** **Graphic Design Generation** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.02117)] <br>
+
+**Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing** <br>
+*Hexuan Wang, Zixian Ma, Ranjay Krishna, Jaemin Cho.* <br>
+arXiv 2026, Johns Hopkins University & University of Washington <br>
+**Graphic Design Editing** **LLM-based** [[Paper](https://arxiv.org/abs/2612.00307)]
+[[Project](https://render-attribution.github.io/)]
+[[Github](https://github.com/render-attribution/render-attribution)] <br>
+
+**Diagnosing the Plan-to-Delivery Gap in Template-Based Agentic Slide Generation** <br>
+*Yewon Kim, Hunmin Yang.* <br>
+WACV 2027 (accepted) <br>
+**Scientific Poster / Slide Generation** **Dataset / Evaluation** [[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)] <br>
+
+**SynthGD: Leveraging Image Generation for Synthetic Graphic Design Data** <br>
+*Julian Jorge Andrade Guerreiro, Hideki Nakayama.* <br>
+WACV 2027 (accepted) <br>
+**Graphic Design Generation** **Dataset / Evaluation** [[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)] <br>
+
+**LEGO: Learned Editable Graphic Outputs for Infographic Decomposition** <br>
+*Abhay Bhandarkar, Raghav Ravi, Ji Li, Vineeth Balasubramanian.* <br>
+WACV 2027 (accepted) <br>
+**Graphic Design Editing** [[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)] <br>
+
+**CANVAS: Consistency-Aware Navigation via Visual Adaptive Sampling for Long-Context Text-to-SVG Generation** <br>
+*Yichen Wu, Haoxuan Qu, Yihang Lou, Hossein Rahmani, Jun Liu.* <br>
+WACV 2027 (accepted), University of Nottingham & Lancaster University & Peking University <br>
+**Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2608.30689)]
+[[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)]
+[[Github](https://github.com/Louis-YW/CANVAS)] <br>
+
+**SketchBloom: Training-Free Vector Sketch Outpainting with Stroke-Level Style Control** <br>
+*Quang-Thinh Nguyen, Duy-Khang Do, Tam V. Nguyen, Minh-Triet Tran, Trung-Nghia Le.* <br>
+WACV 2027 (accepted), University of Science, Ho Chi Minh City & Vietnam National University, Ho Chi Minh City & University of Dayton <br>
+**Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2611.00245)]
+[[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)]
+[[Project](https://khangcntn123.github.io/SketchBloom/)] <br>
+
+**Multi-Object Vector Sketch Animation via Occlusion Resolution and Motion Planning Choreography** <br>
+*Hien Trinh, Trung-Nghia Le.* <br>
+WACV 2027 (accepted), University of Science, Ho Chi Minh City & Vietnam National University, Ho Chi Minh City <br>
+**Graphic Design Editing** [[Project](https://actrinh.github.io/OmniScribble/)]
+[[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)] <br>
+
+**ControlSVG: Exploring Controllable SVG Generation with Autoregressive Models** <br>
+*Qirui Li, Teng Hu, Ran Yi, Paul L Rosin, Yu-Kun Lai.* <br>
+NeurIPS 2026 (accepted) <br>
+**Graphic Design Generation** [[Conference](https://neurips.cc/virtual/2026/poster/151441)] <br>
+
+**VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models** <br>
+*Qijia He, Xunmei Liu, Hammaad Memon, Ziang Li, Zixian Ma, Jaemin Cho, Zhongzheng Ren, Daniel S. Weld, Ranjay Krishna.* <br>
+NeurIPS 2026 (accepted), University of Washington & Allen Institute for AI & University of North Carolina at Chapel Hill <br>
+**Graphic Design Editing** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2603.24575)]
+[[Conference](https://neurips.cc/virtual/2026/poster/138880)]
+[[Project](https://vfig-proj.github.io/)]
+[[Dataset](https://huggingface.co/datasets/QijiaHe/VFIG-Data)] <br>
+
+**NIV: Neural Axis Variations for Variable Font Generation** <br>
+*Nadav Benedek, Ariel Shamir, Ohad Fried.* <br>
+NeurIPS 2026 (accepted), Reichman University & Two Delta <br>
+**Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2606.05261)]
+[[Conference](https://neurips.cc/virtual/2026/poster/154266)]
+[[Project](https://ndvbd.github.io/NIV/)]
+[[Dataset](https://huggingface.co/datasets/ndvb/NIV)] <br>
+
+**Slide P2V-Bench: A Cross-Domain Benchmark for Slide-Centric Scientific Paper-to-Presentation Video Generation** <br>
+*Ligang Huang, Zhou Liu, Wentao Zhang.* <br>
+NeurIPS 2026 (accepted) <br>
+**Scientific Poster / Slide Generation** **Dataset / Evaluation** [[Conference](https://neurips.cc/virtual/2026/poster/139394)]
+[[Github](https://github.com/LittleLucifer1/Slide-P2V-Benchmark)]
+[[Dataset](https://www.kaggle.com/datasets/luciferhuangg/slide-p2v-benchmark)] <br>
 
 **VASP: Visual-anchored Agent for Scientific Poster Generation** <br>
 *Huihan Wang, Jiatian Chen, Yiming Li, Siyuan Zhang, Yanhui Hong, Nan Wang.* <br>
@@ -749,9 +836,9 @@ NeurIPS 2026 (accepted), Tohoku University & RIKEN AIP & NII LLMC & Institute of
 **Dataset / Evaluation** [[Paper](https://openreview.net/forum?id=e4d9v8gOoV)]
 [[Conference](https://neurips.cc/virtual/2026/poster/139221)] <br>
 
-**Designer-RSI: Evolving Procedural Memory from User Traffic for Agentic Graphic Design** <br>
+**Designer-RSI: Evolving Procedural Memory in the Wild for Agentic Graphic Design** <br>
 *Hongyang Du, Lan Yan, Christian Flores, Asim Kadav.* <br>
-NeurIPS 2026 (CLEA Workshop), Adobe & Brown University <br>
+NeurIPS 2026 (CLEA Workshop, oral), Adobe & Brown University <br>
 **Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2609.22086)]
 [[Workshop](https://clea-neurips.github.io/)] <br>
 
@@ -1072,6 +1159,12 @@ ICLR 2026, ByteDance, China & College of Computer Science, Beijing Information S
 [[Github](https://github.com/multimodal-art-projection/P2P)] <br>
 
 ## 2025
+
+**SVG360: Cross-View-Consistent SVG Generation from a Single SVG** <br>
+*Mengnan Jiang, Zhaolin Sun, Christian Franke, Michele Franco Adesso, Antonio Haas, Grace Li Zhang.* <br>
+WACV 2027 (accepted), Mercedes-Benz AG & Technical University of Darmstadt & University of Stuttgart <br>
+**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2511.16766)]
+[[Conference](https://wacv.thecvf.com/Conferences/2027/AcceptedPapers)] <br>
 
 **Dual discriminator GANs with multi-focus label matching for image-aware layout generation** <br>
 *Chenchen Xu, Kaixin Han, Min Zhou, Weiwei Xu.* <br>

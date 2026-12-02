@@ -14,6 +14,9 @@
 
 ## 2026
 
+- [Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors](https://arxiv.org/abs/2612.02439) · AAAI 2027 (accepted)
+- [CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References](https://arxiv.org/abs/2612.02117) · arXiv 2026
+- [VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models](https://arxiv.org/abs/2603.24575) · NeurIPS 2026 (accepted)
 - [VASP: Visual-anchored Agent for Scientific Poster Generation](https://arxiv.org/abs/2611.36048) · arXiv 2026
 - [AdMuse: Skill-Guided Creative Advertising Image Generation](https://doi.org/10.1145/3829339.3847841) · SIGGRAPH Asia 2026 Technical Communications
 - [LiveSVG: Zero-Shot SVG Animation via Video Generation](https://doi.org/10.1145/3829340.3842284) · SIGGRAPH Asia 2026 Conference Papers
@@ -58,7 +61,7 @@
 - [Detect Anything in Graphic Design: Element-Level Rewards for Autoregressive Detection](https://arxiv.org/abs/2609.07072) · NeurIPS 2026 (accepted)
 - [Brief2Design: A Multi-phased, Compositional Approach to Prompt-based Graphic Design](https://arxiv.org/abs/2604.11019) · arXiv 2026
 - [DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation](https://arxiv.org/abs/2602.23438) · arXiv 2026
-- [Designer-RSI: Evolving Procedural Memory from User Traffic for Agentic Graphic Design](https://arxiv.org/abs/2609.22086) · NeurIPS 2026 (CLEA Workshop)
+- [Designer-RSI: Evolving Procedural Memory in the Wild for Agentic Graphic Design](https://arxiv.org/abs/2609.22086) · NeurIPS 2026 (CLEA Workshop, oral)
 - [PosterGen: Aesthetic-Aware Multi-Modal Paper-to-Poster Generation via Multi-Agent LLMs](https://openaccess.thecvf.com/content/CVPR2026F/html/Zhang_PosterGen_Aesthetic-Aware_Multi-Modal_Paper-to-Poster_Generation_Via_Multi-Agent_LLMs_CVPRF_2026_paper.html) · CVPR 2026 Findings
 - [InfoAlign: A Human-AI Co-Creation System for Storytelling with Infographics](https://arxiv.org/abs/2602.22901) · CHI 2026
 - [MaterialVellum: Steering Generative AI by Leveraging Expressive Material Affordances to Form Design Constraints](https://arxiv.org/abs/2611.01800) · UIST 2026

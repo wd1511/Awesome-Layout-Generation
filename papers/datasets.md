@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-01.**
+**Last updated: 2026-12-02.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -18,6 +18,7 @@
 
 ### Document and Interface Datasets
 
+- CalliCanvasBench (347 cases for full-page Chinese calligraphy layout and rendering, 2026) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
 - WebUI Dataset (CHI 2023) [[Paper](https://arxiv.org/abs/2301.13280v1)] [[Download](https://uimodeling.github.io)] <br>
 - M6Doc Dataset (CVPR 2023) [[Paper](https://arxiv.org/abs/2305.08719)] [[Download](https://github.com/HCIILAB/M6Doc)] <br>
 - OmniDocLayout-1M (CVPR 2026) [[Paper](https://arxiv.org/abs/2510.26213)] [[Github](https://github.com/opendatalab/OmniDocLayout)] [[Download](https://huggingface.co/datasets/khr0516/OmniDocLayout-1M)] <br>
@@ -25,6 +26,8 @@
 
 ### Poster and Graphic Design Datasets
 
+- NIV (over one million variable-font tuples derived from Google Fonts, NeurIPS 2026) [[Paper](https://arxiv.org/abs/2606.05261)] [[Dataset](https://huggingface.co/datasets/ndvb/NIV)] <br>
+- LineArtOut-1K (1,024 sketch and reference-style combinations for vector outpainting, 2026) [[Paper](https://arxiv.org/abs/2611.00245)] [[Project](https://khangcntn123.github.io/SketchBloom/)] <br>
 - LayerFolio (100,377 human-reviewed layered scenes with compositing graphs and RGBA assets, 2026) [[Paper](https://arxiv.org/abs/2611.30067)] [[Dataset](https://huggingface.co/datasets/FolioWeaver/LayerFolio)] <br>
 - CGL Dataset v2 (CIKM 2023) [[Paper](https://arxiv.org/abs/2306.09086)] [[Github](https://github.com/liuan0803/RADM?tab=readme-ov-file)] [[Download](https://github.com/liuan0803/RADM?tab=readme-ov-file)] <br>
 - Layout-HF100k (Uni-Layout, ACMMM 2025) [[Paper](https://arxiv.org/abs/2508.02374)] [[Github / Data](https://github.com/JD-GenX/Uni-Layout)] <br>
@@ -60,6 +63,8 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- VFIG-Data (66K scientific figure and SVG pairs, NeurIPS 2026) [[Paper](https://arxiv.org/abs/2603.24575)] [[Dataset](https://huggingface.co/datasets/QijiaHe/VFIG-Data)] <br>
+- Slide P2V-Bench (108 scientific paper and presentation-video pairs, NeurIPS 2026) [[Conference](https://neurips.cc/virtual/2026/poster/139394)] [[Dataset](https://www.kaggle.com/datasets/luciferhuangg/slide-p2v-benchmark)] <br>
 - ReelCodeBench (420 motion-graphics videos for program reconstruction and instruction-based editing, 2026) [[Paper](https://arxiv.org/abs/2611.36565)] [[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)] <br>
 - ChallengeSVG (complex multi-object scenes for editable SVG animation, LiveSVG, SIGGRAPH Asia 2026) [[Paper](https://arxiv.org/abs/2605.30174)] <br>
 - SketchForge-Bench (64 raster illustrations for evaluating editable vector sketches, SIGGRAPH Asia 2026 Technical Communications) [[Project](https://khangcntn123.github.io/SketchForge/)] <br>

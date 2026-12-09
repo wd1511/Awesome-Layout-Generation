@@ -14,6 +14,11 @@
 
 ## 2026
 
+- [PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037) · arXiv 2026
+- [Prior-informed Design: Text-to-Design Generation with Multimodal Priors](https://arxiv.org/abs/2612.10989) · arXiv 2026
+- [GroundedPPT: From Slide Images to Editable PowerPoint via Relation-Aware Reconstruction and Render-Guided Local Refinement](https://arxiv.org/abs/2612.06764) · arXiv 2026
+- [Pixel2Primitives: Geometry-Aware Reconstruction of Editable Scientific Figures](https://arxiv.org/abs/2612.05044) · arXiv 2026
+- [Controllable Layout Generation via Condition-aware Retrieval and Reference-guided Generation](https://doi.org/10.1109/tmm.2026.3761106) · IEEE TMM 2026
 - [Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors](https://arxiv.org/abs/2612.02439) · AAAI 2027 (accepted)
 - [CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References](https://arxiv.org/abs/2612.02117) · arXiv 2026
 - [VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models](https://arxiv.org/abs/2603.24575) · NeurIPS 2026 (accepted)

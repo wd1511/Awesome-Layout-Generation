@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-02.**
+**Last updated: 2026-12-09.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -63,6 +63,9 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- matplotgym (668 tasks for reconstructing published scientific figures from source data, 2026) [[Paper](https://arxiv.org/abs/2612.08586)] <br>
+- GroundedPPT-Bench (300 raster slides paired with editable reconstruction targets, 2026) [[Paper](https://arxiv.org/abs/2612.06764)] <br>
+- P2PBench (150 scientific figures with expert-verified editable primitives, 2026) [[Paper](https://arxiv.org/abs/2612.05044)] <br>
 - VFIG-Data (66K scientific figure and SVG pairs, NeurIPS 2026) [[Paper](https://arxiv.org/abs/2603.24575)] [[Dataset](https://huggingface.co/datasets/QijiaHe/VFIG-Data)] <br>
 - Slide P2V-Bench (108 scientific paper and presentation-video pairs, NeurIPS 2026) [[Conference](https://neurips.cc/virtual/2026/poster/139394)] [[Dataset](https://www.kaggle.com/datasets/luciferhuangg/slide-p2v-benchmark)] <br>
 - ReelCodeBench (420 motion-graphics videos for program reconstruction and instruction-based editing, 2026) [[Paper](https://arxiv.org/abs/2611.36565)] [[Dataset](https://huggingface.co/datasets/marcuskwan/ReelCodeBench)] <br>

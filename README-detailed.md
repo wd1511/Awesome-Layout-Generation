@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-The full bibliography of graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-09.**
+The full bibliography of graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-14.**
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -49,6 +49,7 @@ The full bibliography of graphic layout generation, poster design, document layo
 
 ### Design Evaluation and Scientific Poster Benchmarks
 
+- EaselBench (1,000 tasks comparing coding agents and image generators on creation and editing, 2026) [[Paper](https://arxiv.org/abs/2612.18142)] <br>
 - VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
 - Paper2Poster benchmark (NeurIPS 2025) [[Paper](https://arxiv.org/abs/2505.21497)] [[Project](https://paper2poster.github.io/)] [[Github / Data](https://github.com/Paper2Poster/Paper2Poster)] <br>
 - P2P benchmark (ICLR 2026) [[Paper](https://arxiv.org/abs/2505.17104)] [[Github](https://github.com/multimodal-art-projection/P2P)] <br>
@@ -69,6 +70,8 @@ The full bibliography of graphic layout generation, poster design, document layo
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- LedgerSVG (168 source designs and 600 tasks for SVG generation and stateful editing, 2026) [[Paper](https://arxiv.org/pdf/2612.18432)] <br>
+- SVG-Scope (3,497 samples for reconstruction, restoration and photo-to-SVG abstraction, 2026) [[Paper](https://arxiv.org/abs/2612.16386)] <br>
 - matplotgym (668 tasks for reconstructing published scientific figures from source data, 2026) [[Paper](https://arxiv.org/abs/2612.08586)] <br>
 - GroundedPPT-Bench (300 raster slides paired with editable reconstruction targets, 2026) [[Paper](https://arxiv.org/abs/2612.06764)] <br>
 - P2PBench (150 scientific figures with expert-verified editable primitives, 2026) [[Paper](https://arxiv.org/abs/2612.05044)] <br>
@@ -105,6 +108,51 @@ The full bibliography of graphic layout generation, poster design, document layo
 [Browse all datasets →](papers/datasets.md)
 
 ## 2026
+
+**LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing** <br>
+*Minrui Huang, Miuyi Chan, Jiaxin Li, Zhimeng Zhang, Haiyang Sun, Wenyou Yi, Hao Chen, Zhou Zhao.* <br>
+arXiv 2026 <br>
+**Graphic Design Generation** **Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/pdf/2612.18432)] <br>
+
+**Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs** <br>
+*Runze Li, Lingyong Yan, Yukun Zhao, Jingcheng Shang, Yucheng Shen, Kexin Wang, Weixian Shi, Shuaiqiang Wang, Jianmin Wu.* <br>
+arXiv 2026, Baidu & Harbin University of Science and Technology & Shandong University & Institute of Computing Technology, Chinese Academy of Sciences & Soochow University & Tsinghua University <br>
+**Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2612.18405)] <br>
+
+**GenByCode: Can Coding Agents Do the Job of Image Generation Models?** <br>
+*Tianqi You, Yueyang Ding, Hongmin Zhan, Qiang Zhang, Lifeng Chen, Sen Tao, Jiawei Liu, Zheng-Jun Zha.* <br>
+arXiv 2026, University of Science and Technology of China & University of Chinese Academy of Sciences & University of Georgia <br>
+**Graphic Design Generation** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.18142)] <br>
+
+**Code as Pixels: Language Model Programs for Better Image Diffusion** <br>
+*Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui, Shitian Zhao, Vitor Guizilini, Chen Wei, Junjie Ye, Yue Wang.* <br>
+arXiv 2026, University of Southern California & Brown University & Rice University & Cornell University & Toyota Research Institute <br>
+**Content-Aware** **Graphic Design Editing** **LLM-based** [[Paper](https://arxiv.org/abs/2612.17346)] [[Project](https://hongyang-du.github.io/code_as_pixels/)] [[GitHub](https://github.com/Hongyang-Du/code_as_pixels)] <br>
+
+**FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation** <br>
+*Siyu Yan, Yifan Chang, Jie Zhang, Shuaiqi Cheng, Jieying Li, Kang He, Kaipeng Zhang, Bo Zhang, Song Guo, Yihao Liu.* <br>
+arXiv 2026, Shanghai AI Laboratory & HKUST & Shanghai Innovation Institute & University of Science and Technology of China & HKUST (Guangzhou) & Wuhan University <br>
+**Graphic Design Generation** **Graphic Design Editing** **LLM-based** [[Paper](https://arxiv.org/abs/2612.16979)] [[Project](https://sgysy.github.io/figarchitect/)] [[GitHub](https://github.com/SGYSY/FigArchitect)] <br>
+
+**Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation** <br>
+*Rui Zhang, Junhao Cao, Yixin Su.* <br>
+arXiv 2026, Huazhong University of Science and Technology <br>
+**Graphic Design Editing** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.16386)] <br>
+
+**StruC: Structured SVG Generation via Contour Latent Flow** <br>
+*Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang.* <br>
+arXiv 2026, Simon Fraser University & Amazon <br>
+**Graphic Design Generation** **Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.15910)] [[Project](https://mingrui-zhao.github.io/StruC/)] <br>
+
+**Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation** <br>
+*Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu.* <br>
+arXiv 2026, Qwen-Image Team <br>
+**Graphic Design Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2612.15631)] [[GitHub](https://github.com/QwenLM/Qwen-SVG)] <br>
+
+**CompVecFont: Component-aware Autoregressive Generation for Vector Fonts** <br>
+*Hao Yuan, Cheng Xu, Xing Chen, Zhouhui Lian.* <br>
+AAAI 2027 (accepted) <br>
+**Graphic Design Generation** **Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.14178)] <br>
 
 **PaperAvocado: Text-to-SVG Generation for Academic Illustrations** <br>
 *MarkX Qian, Biao Wu, Yiran Wang, Junfeng Yan, Jin Jiang, Meng Fang, Wenhao Wang.* <br>

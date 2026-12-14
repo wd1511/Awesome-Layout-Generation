@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-09.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-14.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,11 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 
 ## 2026
 
+- [LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing](https://arxiv.org/pdf/2612.18432) · arXiv 2026
+- [Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs](https://arxiv.org/abs/2612.18405) · arXiv 2026
+- [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979) · arXiv 2026
+- [StruC: Structured SVG Generation via Contour Latent Flow](https://arxiv.org/abs/2612.15910) · arXiv 2026
+- [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) · arXiv 2026
 - [PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037) · arXiv 2026
 - [Prior-informed Design: Text-to-Design Generation with Multimodal Priors](https://arxiv.org/abs/2612.10989) · arXiv 2026
 - [GroundedPPT: From Slide Images to Editable PowerPoint via Relation-Aware Reconstruction and Render-Guided Local Refinement](https://arxiv.org/abs/2612.06764) · arXiv 2026

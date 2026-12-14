@@ -14,6 +14,11 @@
 
 ## 2026
 
+- [LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing](https://arxiv.org/pdf/2612.18432) · arXiv 2026
+- [Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs](https://arxiv.org/abs/2612.18405) · arXiv 2026
+- [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979) · arXiv 2026
+- [StruC: Structured SVG Generation via Contour Latent Flow](https://arxiv.org/abs/2612.15910) · arXiv 2026
+- [Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation](https://arxiv.org/abs/2612.15631) · arXiv 2026
 - [PaperAvocado: Text-to-SVG Generation for Academic Illustrations](https://arxiv.org/abs/2612.11037) · arXiv 2026
 - [Prior-informed Design: Text-to-Design Generation with Multimodal Priors](https://arxiv.org/abs/2612.10989) · arXiv 2026
 - [GroundedPPT: From Slide Images to Editable PowerPoint via Relation-Aware Reconstruction and Render-Guided Local Refinement](https://arxiv.org/abs/2612.06764) · arXiv 2026

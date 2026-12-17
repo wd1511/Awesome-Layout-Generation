@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-12-14.**
+**Last updated: 2026-12-17.**
 
 ## Datasets
 
@@ -41,6 +41,7 @@
 
 ### Design Evaluation and Scientific Poster Benchmarks
 
+- Tangram-DGU (six tasks for generating and understanding tangram designs, 2026) [[Paper](https://arxiv.org/abs/2612.24433)] <br>
 - EaselBench (1,000 tasks comparing coding agents and image generators on creation and editing, 2026) [[Paper](https://arxiv.org/abs/2612.18142)] <br>
 - VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
 - Paper2Poster benchmark (NeurIPS 2025) [[Paper](https://arxiv.org/abs/2505.21497)] [[Project](https://paper2poster.github.io/)] [[Github / Data](https://github.com/Paper2Poster/Paper2Poster)] <br>
@@ -62,6 +63,7 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- Unlimited SVG Bench (500 images across 15 visual categories with 22,796 evaluation questions, 2026) [[Paper](https://arxiv.org/abs/2612.24780)] [[Project](https://unlimited-svg.github.io/)] [[GitHub](https://github.com/ernie-research/Unlimited-SVG-Bench)] <br>
 - LedgerSVG (168 source designs and 600 tasks for SVG generation and stateful editing, 2026) [[Paper](https://arxiv.org/pdf/2612.18432)] <br>
 - SVG-Scope (3,497 samples for reconstruction, restoration and photo-to-SVG abstraction, 2026) [[Paper](https://arxiv.org/abs/2612.16386)] <br>
 - matplotgym (668 tasks for reconstructing published scientific figures from source data, 2026) [[Paper](https://arxiv.org/abs/2612.08586)] <br>
@@ -98,6 +100,51 @@
 - MotionGraphicsBench (SVG motion editing with programmatic spatial, appearance and temporal verification, 2026) [[Paper](https://arxiv.org/abs/2611.10592)] [[Project](https://motion-graphics-bench.github.io/)] <br>
 
 ## 2026
+
+**GlyphTune: Controlling Stroke Deformation for Chinese Semantic Typography** <br>
+*Kunchong Shi, Jing Zhang.* <br>
+arXiv 2026, East China University of Science and Technology <br>
+**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.26518)] [[GitHub](https://github.com/JingVIPLab/GlyphTune)] <br>
+
+**Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything** <br>
+*Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang.* <br>
+arXiv 2026, Baidu ERNIE Multimodal Team <br>
+**Graphic Design Generation** **Graphic Design Editing** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.24780)] [[Project](https://unlimited-svg.github.io/)] [[GitHub](https://github.com/ernie-research/Unlimited-SVG-Bench)] <br>
+
+**Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models** <br>
+*Zeping Li, Martin Bell, Fang Chen, Richard Cartwright, Catarina Moreira, Aninda Saha.* <br>
+arXiv 2026, University of Technology Sydney & Canva Research <br>
+**Graphic Design Generation** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.24433)] <br>
+
+**HF-Font: Few-Shot Font Generation via High-Frequency Style Enhancement and Fusion** <br>
+*Weiran Chen, Guiqian Zhu, Ying Li, Yi Ji, Chunping Liu.* <br>
+arXiv 2026, Fudan University & Soochow University <br>
+**Graphic Design Generation** [[Paper](https://arxiv.org/abs/2612.23702)] [[GitHub](https://github.com/wrchen2001/HF-Font)] <br>
+
+**CelVec: Generating Vector Illustrations with Coupled Strokes and Regions** <br>
+*Xingyue Lin, Shuai Peng, Linchuan Gan, Jin Jiang, Liangcai Gao.* <br>
+arXiv 2026, Peking University <br>
+**Graphic Design Generation** **Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.21794)] <br>
+
+**TransFont: Learning Transparent Typography from a Single Example with Controllable Boundary Stylization** <br>
+*Wuyang Luo, Yiwei Qu, Su Yang.* <br>
+AAAI 2027 (accepted) <br>
+**Graphic Design Generation** **Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.21156)] <br>
+
+**HALO: Holistic Amodal Layered Vectorization for Editable SVGs** <br>
+*Jianhuang He, Min Lu, Yuanfeng He, Zheng Gu, Zhida Sun, Daniel Cohen-Or, Hui Huang.* <br>
+arXiv 2026, Shenzhen University & Hong Kong University of Science and Technology (Guangzhou) & Tel Aviv University <br>
+**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.20683)] <br>
+
+**Steer, Don't Retrain: Test-Time Aesthetic Refinement of Frozen Vision-Language Layout Generators** <br>
+*Chirag Sehgal, Nikitha SR, Aradhya Neeraj Mathur, Mayur Hemani, Mausoom Sarkar.* <br>
+AAAI 2027 (accepted) <br>
+**Content-Aware** **LLM-based** [[Paper](https://arxiv.org/abs/2612.20557)] [[Project](https://testar.chirag17sehgal.workers.dev/)] <br>
+
+**Correspondence-Preserving Bézier Splines for Editable Video Rotoscoping** <br>
+*Laszlo Rikker, Yijie Guo, Yue Wang, Olivier Brochu Dufour.* <br>
+SIGGRAPH Asia 2026 Technical Communications, DNEG / BRAHMA AI & DNEG <br>
+**Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.18363)] [[DOI](https://doi.org/10.1145/3829339.3847825)] <br>
 
 **LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing** <br>
 *Minrui Huang, Miuyi Chan, Jiaxin Li, Zhimeng Zhang, Haiyang Sun, Wenyou Yi, Hao Chen, Zhou Zhao.* <br>

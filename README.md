@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-14.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-17.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,10 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 
 ## 2026
 
+- [Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://arxiv.org/abs/2612.24780) · arXiv 2026
+- [Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2612.24433) · arXiv 2026
+- [HALO: Holistic Amodal Layered Vectorization for Editable SVGs](https://arxiv.org/abs/2612.20683) · arXiv 2026
+- [Steer, Don't Retrain: Test-Time Aesthetic Refinement of Frozen Vision-Language Layout Generators](https://arxiv.org/abs/2612.20557) · AAAI 2027 (accepted)
 - [LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing](https://arxiv.org/pdf/2612.18432) · arXiv 2026
 - [Translating Research to Slides: Audience-Grounded Presentation Generation via Verifiable Transduction Graphs](https://arxiv.org/abs/2612.18405) · arXiv 2026
 - [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979) · arXiv 2026

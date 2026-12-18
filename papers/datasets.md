@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-17.**
+**Last updated: 2026-12-19.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -43,6 +43,7 @@
 
 ### Design Evaluation and Scientific Poster Benchmarks
 
+- IlluGenBench (296 medical illustration tasks with 9,015 evaluation criteria, 2026) [[Paper](https://neurips.cc/virtual/2026/poster/152588)] <br>
 - Tangram-DGU (six tasks for generating and understanding tangram designs, 2026) [[Paper](https://arxiv.org/abs/2612.24433)] <br>
 - EaselBench (1,000 tasks comparing coding agents and image generators on creation and editing, 2026) [[Paper](https://arxiv.org/abs/2612.18142)] <br>
 - VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>

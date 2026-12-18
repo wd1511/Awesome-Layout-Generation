@@ -1,6 +1,6 @@
 # Full bibliography
 
-**Last updated: 2026-12-17.**
+**Last updated: 2026-12-19.**
 
 ## Datasets
 
@@ -41,6 +41,7 @@
 
 ### Design Evaluation and Scientific Poster Benchmarks
 
+- IlluGenBench (296 medical illustration tasks with 9,015 evaluation criteria, 2026) [[Paper](https://neurips.cc/virtual/2026/poster/152588)] <br>
 - Tangram-DGU (six tasks for generating and understanding tangram designs, 2026) [[Paper](https://arxiv.org/abs/2612.24433)] <br>
 - EaselBench (1,000 tasks comparing coding agents and image generators on creation and editing, 2026) [[Paper](https://arxiv.org/abs/2612.18142)] <br>
 - VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
@@ -100,6 +101,26 @@
 - MotionGraphicsBench (SVG motion editing with programmatic spatial, appearance and temporal verification, 2026) [[Paper](https://arxiv.org/abs/2611.10592)] [[Project](https://motion-graphics-bench.github.io/)] <br>
 
 ## 2026
+
+**Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations** <br>
+*Meng Lou, Linwei Chen, Qijia Tian, Yizhou Yu, Hong-Yu Zhou.* <br>
+IEEE Transactions on Visualization and Computer Graphics 2026, The University of Hong Kong & Tsinghua University <br>
+**Survey** **Graphic Design Generation** **Graphic Design Editing** [[Paper](https://arxiv.org/abs/2612.27804)] [[Journal](https://doi.org/10.1109/TVCG.2026.3764593)] <br>
+
+**MedIGen: Towards Reliable Medical Illustration Generation via Interleaved Introspective Reasoning** <br>
+*Rongsheng Wang, Hongru Zhou, Ruizhe Zhou, Haoming Chen, Zhenyang Cai, Junying Chen, Minghao Wu, Yaofei Duan, Ziyi Zeng, Benyou Wang.* <br>
+NeurIPS 2026 <br>
+**Scientific Figure Generation / Evaluation** [[Conference](https://neurips.cc/virtual/2026/poster/152588)] <br>
+
+**CyCLeGen: Cycle-Consistent Layout Prediction and Image Generation** <br>
+*Xiaojun Shan, Haoyu Shen, Yucheng Mao, Haiyang Xu, Xiang Zhang, Abhay Anand, Bingnan Li, Zhuowen Tu.* <br>
+NeurIPS 2026 <br>
+**Scene Layout Generation** [[Conference](https://neurips.cc/virtual/2026/poster/153270)] <br>
+
+**Scene Layout Generation with Rectified Flow** <br>
+*Cameron Braunstein, Hevra Petekkaya, Jan Eric Lenssen, Mariya Toneva, Eddy Ilg.* <br>
+TMLR 2026 <br>
+**Scene Layout Generation** [[Paper](https://openreview.net/forum?id=YGsQxG5ubd)] [[arXiv](https://arxiv.org/abs/2412.05003)] <br>
 
 **GlyphTune: Controlling Stroke Deformation for Chinese Semantic Typography** <br>
 *Kunchong Shi, Jing Zhang.* <br>

@@ -14,6 +14,8 @@
 
 ## 2026
 
+- [Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations](https://arxiv.org/abs/2612.27804) · IEEE Transactions on Visualization and Computer Graphics 2026
+- [Scene Layout Generation with Rectified Flow](https://openreview.net/forum?id=YGsQxG5ubd) · TMLR 2026
 - [Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://arxiv.org/abs/2612.24780) · arXiv 2026
 - [Tangram-DGU: Benchmarking Design Generation and Understanding in Multimodal Large Language Models](https://arxiv.org/abs/2612.24433) · arXiv 2026
 - [HALO: Holistic Amodal Layered Vectorization for Editable SVGs](https://arxiv.org/abs/2612.20683) · arXiv 2026

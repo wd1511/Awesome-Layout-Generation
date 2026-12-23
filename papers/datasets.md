@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-19.**
+**Last updated: 2026-12-23.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -18,6 +18,7 @@
 
 ### Document and Interface Datasets
 
+- Complex-UIG (480 UI generation tasks grounded in real tool results, 2026) [[Paper](https://arxiv.org/abs/2612.34361)] <br>
 - CalliCanvasBench (347 cases for full-page Chinese calligraphy layout and rendering, 2026) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
 - WebUI Dataset (CHI 2023) [[Paper](https://arxiv.org/abs/2301.13280v1)] [[Download](https://uimodeling.github.io)] <br>
 - M6Doc Dataset (CVPR 2023) [[Paper](https://arxiv.org/abs/2305.08719)] [[Download](https://github.com/HCIILAB/M6Doc)] <br>
@@ -66,6 +67,7 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- DeskEval-Slides (192 full-deck presentation generation tasks across eight application domains, 2026) [[Paper](https://arxiv.org/abs/2612.31455)] [[Project](https://workbuddybench.com/deskeval-slides.html)] [[GitHub](https://github.com/Tencent/workbuddy-bench/tree/deskeval/slides)] <br>
 - Unlimited SVG Bench (500 images across 15 visual categories with 22,796 evaluation questions, 2026) [[Paper](https://arxiv.org/abs/2612.24780)] [[Project](https://unlimited-svg.github.io/)] [[GitHub](https://github.com/ernie-research/Unlimited-SVG-Bench)] <br>
 - LedgerSVG (168 source designs and 600 tasks for SVG generation and stateful editing, 2026) [[Paper](https://arxiv.org/pdf/2612.18432)] <br>
 - SVG-Scope (3,497 samples for reconstruction, restoration and photo-to-SVG abstraction, 2026) [[Paper](https://arxiv.org/abs/2612.16386)] <br>

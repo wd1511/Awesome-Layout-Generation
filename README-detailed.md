@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-The full bibliography of graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-19.**
+The full bibliography of graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-23.**
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,7 @@ The full bibliography of graphic layout generation, poster design, document layo
 
 ### Document and Interface Datasets
 
+- Complex-UIG (480 UI generation tasks grounded in real tool results, 2026) [[Paper](https://arxiv.org/abs/2612.34361)] <br>
 - CalliCanvasBench (347 cases for full-page Chinese calligraphy layout and rendering, 2026) [[Paper](https://arxiv.org/abs/2612.02117)] <br>
 - WebUI Dataset (CHI 2023) [[Paper](https://arxiv.org/abs/2301.13280v1)] [[Download](https://uimodeling.github.io)] <br>
 - M6Doc Dataset (CVPR 2023) [[Paper](https://arxiv.org/abs/2305.08719)] [[Download](https://github.com/HCIILAB/M6Doc)] <br>
@@ -72,6 +73,7 @@ The full bibliography of graphic layout generation, poster design, document layo
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- DeskEval-Slides (192 full-deck presentation generation tasks across eight application domains, 2026) [[Paper](https://arxiv.org/abs/2612.31455)] [[Project](https://workbuddybench.com/deskeval-slides.html)] [[GitHub](https://github.com/Tencent/workbuddy-bench/tree/deskeval/slides)] <br>
 - Unlimited SVG Bench (500 images across 15 visual categories with 22,796 evaluation questions, 2026) [[Paper](https://arxiv.org/abs/2612.24780)] [[Project](https://unlimited-svg.github.io/)] [[GitHub](https://github.com/ernie-research/Unlimited-SVG-Bench)] <br>
 - LedgerSVG (168 source designs and 600 tasks for SVG generation and stateful editing, 2026) [[Paper](https://arxiv.org/pdf/2612.18432)] <br>
 - SVG-Scope (3,497 samples for reconstruction, restoration and photo-to-SVG abstraction, 2026) [[Paper](https://arxiv.org/abs/2612.16386)] <br>
@@ -111,6 +113,31 @@ The full bibliography of graphic layout generation, poster design, document layo
 [Browse all datasets →](papers/datasets.md)
 
 ## 2026
+
+**Selective Privileged Alignment for Faithful UI Generation** <br>
+*Xingyun Hong, Bing Xu, Zhipeng Xu, Yu Zhang, Hao Wu, Yongheng Zhang, Xiongnan Jin.* <br>
+arXiv 2026, China Mobile & Tsinghua University & Shenzhen University <br>
+**UI Generation** **LLM-based** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.34361)] <br>
+
+**DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation** <br>
+*Jiaxin Hong, Jian Hu, Kehan Wang, Yanpei Guo, Xinhao Zhong, Qianyu Li, Mengxuan Wu, Chonghua Liao, Hao Tan, Yinsong Liu, Yunfei Wu, Ziheng Qin, Yuhang Jiang, Xuanlei Zhao, Haiyang Guo, Wanbo Zhang, Zichang Tan, Mingjia Shi, Jason Li, Zheng Zhu, Shangchen Zhou, Kaijing Chen, Mingcai Jiang, Xiao Xiao, Weijie Chen, Zihan Xu, Ke Li, Yongxiang Hua, Zhixiang Wei, Xin Li, Xing Sun, Junyuan Hong, Yixiao Chen, Qiang Lin, Huazhe Xu, Atlas Wang, Haoyu Cao, Ruicheng Feng, Kai Wang.* <br>
+arXiv 2026, WorkBuddy & Youtu Lab & Tencent Docs & IMA <br>
+**Scientific Poster / Slide Generation** **Dataset / Evaluation** [[Paper](https://arxiv.org/abs/2612.31455)] [[Project](https://workbuddybench.com/deskeval-slides.html)] [[GitHub](https://github.com/Tencent/workbuddy-bench/tree/deskeval/slides)] <br>
+
+**IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code** <br>
+*Guanzhong He, Yunjia Qi, Zhen Yang, Bin Xu, Lei Hou, Juanzi Li.* <br>
+arXiv 2026, Tsinghua University <br>
+**UI-to-Code** **Graphic Design Editing** **LLM-based** [[Paper](https://arxiv.org/abs/2612.30813)] <br>
+
+**Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene** <br>
+*Phong Nguyen, Duc Pham, Tuan Tran Anh, Muhammad Abu Ahmad, Arham Ahmed, Hiep Nguyen, Phuong Ho, László Kopácsi, Daniel Sonntag.* <br>
+arXiv 2026 <br>
+**Scene Layout Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2612.30598)] [[Project](https://setpiece-project.github.io/)] <br>
+
+**PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State** <br>
+*Jingqi Wu, Zheng Li, Xiang Li, Ming-Ming Cheng, Shikun Feng, Shiqi Yu, Qinghe Huang.* <br>
+AAAI 2027 (accepted) <br>
+**Scientific Poster / Slide Generation** **LLM-based** [[Paper](https://arxiv.org/abs/2612.30112)] <br>
 
 **Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations** <br>
 *Meng Lou, Linwei Chen, Qijia Tian, Yizhou Yu, Hong-Yu Zhou.* <br>

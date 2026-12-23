@@ -14,6 +14,10 @@
 
 ## 2026
 
+- [Selective Privileged Alignment for Faithful UI Generation](https://arxiv.org/abs/2612.34361) · arXiv 2026
+- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455) · arXiv 2026
+- [IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code](https://arxiv.org/abs/2612.30813) · arXiv 2026
+- [PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State](https://arxiv.org/abs/2612.30112) · AAAI 2027 (accepted)
 - [Vector Graphics Generation: Structured Visual Program Synthesis, Editing, and Evaluations](https://arxiv.org/abs/2612.27804) · IEEE Transactions on Visualization and Computer Graphics 2026
 - [Scene Layout Generation with Rectified Flow](https://openreview.net/forum?id=YGsQxG5ubd) · TMLR 2026
 - [Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything](https://arxiv.org/abs/2612.24780) · arXiv 2026

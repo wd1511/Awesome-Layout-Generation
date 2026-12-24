@@ -2,7 +2,7 @@
 
 # Datasets and benchmarks
 
-**Last updated: 2026-12-23.**
+**Last updated: 2026-12-25.**
 
 [Datasets](datasets.md) | [2026](2026.md) | [2025](2025.md) | [2024](2024.md) | [2023](2023.md) | [2022](2022.md) | [2021 and earlier](before-2021.md)
 
@@ -47,7 +47,7 @@
 - IlluGenBench (296 medical illustration tasks with 9,015 evaluation criteria, 2026) [[Paper](https://neurips.cc/virtual/2026/poster/152588)] <br>
 - Tangram-DGU (six tasks for generating and understanding tangram designs, 2026) [[Paper](https://arxiv.org/abs/2612.24433)] <br>
 - EaselBench (1,000 tasks comparing coding agents and image generators on creation and editing, 2026) [[Paper](https://arxiv.org/abs/2612.18142)] <br>
-- VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, 2026) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
+- VASP-data (figure extraction, scientific poster presentation and coverage of author-identified key information, accepted at ICLR 2027) [[Paper](https://arxiv.org/abs/2611.36048)] [[Dataset](https://huggingface.co/datasets/WTHH031230/VASP-data)] <br>
 - Paper2Poster benchmark (NeurIPS 2025) [[Paper](https://arxiv.org/abs/2505.21497)] [[Project](https://paper2poster.github.io/)] [[Github / Data](https://github.com/Paper2Poster/Paper2Poster)] <br>
 - P2P benchmark (ICLR 2026) [[Paper](https://arxiv.org/abs/2505.17104)] [[Github](https://github.com/multimodal-art-projection/P2P)] <br>
 - Graphic-Design-Bench (NeurIPS 2026, accepted) [[Paper](https://arxiv.org/abs/2604.04192)] [[Github](https://github.com/purvanshi/lica-bench)] <br>
@@ -67,6 +67,7 @@
 
 ### Slide, Infographic and Structured Editing Benchmarks
 
+- PanelPatch evaluation (540 feasible dialogue-driven layout requests on Manga109 with annotated boxes, 2026) [[Paper](https://arxiv.org/abs/2612.36238)] <br>
 - DeskEval-Slides (192 full-deck presentation generation tasks across eight application domains, 2026) [[Paper](https://arxiv.org/abs/2612.31455)] [[Project](https://workbuddybench.com/deskeval-slides.html)] [[GitHub](https://github.com/Tencent/workbuddy-bench/tree/deskeval/slides)] <br>
 - Unlimited SVG Bench (500 images across 15 visual categories with 22,796 evaluation questions, 2026) [[Paper](https://arxiv.org/abs/2612.24780)] [[Project](https://unlimited-svg.github.io/)] [[GitHub](https://github.com/ernie-research/Unlimited-SVG-Bench)] <br>
 - LedgerSVG (168 source designs and 600 tasks for SVG generation and stateful editing, 2026) [[Paper](https://arxiv.org/pdf/2612.18432)] <br>
@@ -89,7 +90,7 @@
 - SlidesGen-Bench / Slides-Align1.5k (EMNLP 2026) [[Paper](https://arxiv.org/abs/2601.09487)] [[Github / Data](https://github.com/YunqiaoYang/SlidesGen-Bench)] <br>
 - DECKBench (KDD 2026) [[Paper](https://arxiv.org/abs/2602.13318)] [[Github / Data](https://github.com/morgan-heisler/DeckBench)] <br>
 - CanvasBench (editable diagram creation, EvoDesign, NeurIPS 2026, accepted) [[Paper](https://arxiv.org/abs/2604.09568)] [[Github](https://github.com/GeminiLight/EvoDesign)] <br>
-- DrawAI-Bench (raster-to-editable reconstruction of figures, slides, posters and diagrams, 2026) [[Paper](https://arxiv.org/abs/2608.00548)] [[Project](https://drawai.renaissancemind.ai/)] [[Github](https://github.com/Renaissance-Mind/DrawAI)] [[Dataset (Lite)](https://huggingface.co/datasets/caopu/DrawAI-Bench-Lite)] <br>
+- DrawAI-Bench (raster-to-editable reconstruction of figures, slides, posters and diagrams, accepted at AAAI 2027) [[Paper](https://arxiv.org/abs/2608.00548)] [[Project](https://drawai.renaissancemind.ai/)] [[Github](https://github.com/Renaissance-Mind/DrawAI)] [[Dataset (Lite)](https://huggingface.co/datasets/caopu/DrawAI-Bench-Lite)] <br>
 - VeriEdit-Bench (structured-asset editing, 2026) [[Paper](https://arxiv.org/abs/2610.04381)] [[Github / Data](https://github.com/flare200020/VeriEdit-Bench)] <br>
 - SciFormaBench-2K (component, arrow and text fidelity in scientific diagrams, SIGGRAPH Asia 2026) [[Paper](https://doi.org/10.1145/3829340.3842172)] [[Benchmark](https://huggingface.co/datasets/microsoft/SciFormaBench)] <br>
 - PPTBench (editable scientific-diagram reconstruction, 2026) [[Paper](https://arxiv.org/abs/2609.29718)] [[Project](https://lab.einsia.ai/pptbench)] <br>

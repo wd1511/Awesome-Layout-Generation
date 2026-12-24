@@ -2,7 +2,7 @@
 
 # Awesome Layout Generation [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/wd1511/Awesome-Layout-Generation)
 
-Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-23.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
+Selected papers on graphic layout generation, poster design, document layouts, and editable graphics. **Last updated: 2026-12-25.** For the complete list of papers and their authors, see the [full bibliography](README-detailed.md).
 
 [Datasets](#datasets) | [2026](#2026) | [2025](#2025) | [2024](#2024) | [2023](#2023) | [2022](#2022) | [2021 and earlier](#2021-and-earlier)
 
@@ -24,6 +24,9 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 
 ## 2026
 
+- [See the Deck, Remember What Works: Aesthetic Slide Generation through Experience Accumulation](https://arxiv.org/abs/2612.36288) · arXiv 2026
+- [PanelPatch: Editing Manga Layouts through Dialogue](https://arxiv.org/abs/2612.36238) · arXiv 2026
+- [SpaRL: Reinforcing Spatial Layout in Language Models for Structured Diagram Generation](https://doi.org/10.1109/ictai70596.2026.00125) · ICTAI 2026
 - [Selective Privileged Alignment for Faithful UI Generation](https://arxiv.org/abs/2612.34361) · arXiv 2026
 - [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455) · arXiv 2026
 - [IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code](https://arxiv.org/abs/2612.30813) · arXiv 2026
@@ -47,7 +50,7 @@ Selected papers on graphic layout generation, poster design, document layouts, a
 - [Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors](https://arxiv.org/abs/2612.02439) · AAAI 2027 (accepted)
 - [CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References](https://arxiv.org/abs/2612.02117) · arXiv 2026
 - [VFIG: Vectorizing Complex Figures in SVG with Vision-Language Models](https://arxiv.org/abs/2603.24575) · NeurIPS 2026 (accepted)
-- [VASP: Visual-anchored Agent for Scientific Poster Generation](https://arxiv.org/abs/2611.36048) · arXiv 2026
+- [VASP: Visual-anchored Agent for Scientific Poster Generation](https://arxiv.org/abs/2611.36048) · ICLR 2027 (accepted)
 - [AdMuse: Skill-Guided Creative Advertising Image Generation](https://doi.org/10.1145/3829339.3847841) · SIGGRAPH Asia 2026 Technical Communications
 - [LiveSVG: Zero-Shot SVG Animation via Video Generation](https://doi.org/10.1145/3829340.3842284) · SIGGRAPH Asia 2026 Conference Papers
 - [KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization](https://arxiv.org/abs/2611.33715) · arXiv 2026
